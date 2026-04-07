@@ -1,0 +1,5130 @@
+{
+  "EfficientNet-B3 (baseline)": {
+    "accuracy": 0.7029003470500743,
+    "roc_auc": 0.9871442646537049,
+    "macro_precision": 0.4522528603328095,
+    "macro_recall": 0.4244709215908618,
+    "macro_f1": 0.4223997540391266,
+    "report": {
+      "Agaricus altipes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Agaricus arvensis": {
+        "precision": 0.5647058823529412,
+        "recall": 0.6486486486486487,
+        "f1-score": 0.6037735849056604,
+        "support": 74.0
+      },
+      "Agaricus augustus": {
+        "precision": 0.8611111111111112,
+        "recall": 0.7607361963190185,
+        "f1-score": 0.8078175895765473,
+        "support": 163.0
+      },
+      "Agaricus bernardii": {
+        "precision": 0.5238095238095238,
+        "recall": 0.5789473684210527,
+        "f1-score": 0.55,
+        "support": 19.0
+      },
+      "Agaricus bisporus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "Agaricus bitorquis": {
+        "precision": 0.704225352112676,
+        "recall": 0.7575757575757576,
+        "f1-score": 0.7299270072992701,
+        "support": 66.0
+      },
+      "Agaricus bohusii": {
+        "precision": 0.6666666666666666,
+        "recall": 0.42857142857142855,
+        "f1-score": 0.5217391304347826,
+        "support": 14.0
+      },
+      "Agaricus brunneolus": {
+        "precision": 0.5,
+        "recall": 0.75,
+        "f1-score": 0.6,
+        "support": 4.0
+      },
+      "Agaricus campestris": {
+        "precision": 0.4823529411764706,
+        "recall": 0.7068965517241379,
+        "f1-score": 0.5734265734265734,
+        "support": 58.0
+      },
+      "Agaricus crocodilinus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 13.0
+      },
+      "Agaricus cupreobrunneus": {
+        "precision": 0.2,
+        "recall": 0.5,
+        "f1-score": 0.2857142857142857,
+        "support": 2.0
+      },
+      "Agaricus depauperatus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "Agaricus devoniensis": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Agaricus dulcidulus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Agaricus impudicus": {
+        "precision": 0.5564516129032258,
+        "recall": 0.7840909090909091,
+        "f1-score": 0.6509433962264151,
+        "support": 88.0
+      },
+      "Agaricus langei": {
+        "precision": 0.2857142857142857,
+        "recall": 0.14285714285714285,
+        "f1-score": 0.19047619047619047,
+        "support": 14.0
+      },
+      "Agaricus lanipes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Agaricus litoralis": {
+        "precision": 0.375,
+        "recall": 0.42857142857142855,
+        "f1-score": 0.4,
+        "support": 7.0
+      },
+      "Agaricus moelleri": {
+        "precision": 0.5454545454545454,
+        "recall": 0.4,
+        "f1-score": 0.46153846153846156,
+        "support": 15.0
+      },
+      "Agaricus subfloccosus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Agaricus subperonatus": {
+        "precision": 0.35294117647058826,
+        "recall": 0.6,
+        "f1-score": 0.4444444444444444,
+        "support": 10.0
+      },
+      "Agaricus sylvaticus": {
+        "precision": 0.5416666666666666,
+        "recall": 0.48148148148148145,
+        "f1-score": 0.5098039215686274,
+        "support": 27.0
+      },
+      "Agaricus sylvicola": {
+        "precision": 0.6714285714285714,
+        "recall": 0.6025641025641025,
+        "f1-score": 0.6351351351351351,
+        "support": 78.0
+      },
+      "Agaricus xanthodermus": {
+        "precision": 0.819672131147541,
+        "recall": 0.6369426751592356,
+        "f1-score": 0.7168458781362007,
+        "support": 157.0
+      },
+      "Amanita ceciliae": {
+        "precision": 0.5789473684210527,
+        "recall": 0.6111111111111112,
+        "f1-score": 0.5945945945945946,
+        "support": 18.0
+      },
+      "Amanita citrina": {
+        "precision": 0.7878787878787878,
+        "recall": 0.6310679611650486,
+        "f1-score": 0.7008086253369272,
+        "support": 206.0
+      },
+      "Amanita crocea": {
+        "precision": 0.7575757575757576,
+        "recall": 0.6944444444444444,
+        "f1-score": 0.7246376811594203,
+        "support": 36.0
+      },
+      "Amanita franchetii": {
+        "precision": 1.0,
+        "recall": 0.4117647058823529,
+        "f1-score": 0.5833333333333334,
+        "support": 17.0
+      },
+      "Amanita fulva": {
+        "precision": 0.8939929328621908,
+        "recall": 0.900355871886121,
+        "f1-score": 0.8971631205673759,
+        "support": 281.0
+      },
+      "Amanita gemmata": {
+        "precision": 0.42424242424242425,
+        "recall": 0.5384615384615384,
+        "f1-score": 0.4745762711864407,
+        "support": 26.0
+      },
+      "Amanita huijsmanii": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "Amanita lividopallescens": {
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1-score": 0.75,
+        "support": 4.0
+      },
+      "Amanita muscaria": {
+        "precision": 0.9461538461538461,
+        "recall": 0.9461538461538461,
+        "f1-score": 0.9461538461538461,
+        "support": 260.0
+      },
+      "Amanita olivaceogrisea": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "Amanita pantherina": {
+        "precision": 0.7449664429530202,
+        "recall": 0.8222222222222222,
+        "f1-score": 0.7816901408450704,
+        "support": 135.0
+      },
+      "Amanita phalloides": {
+        "precision": 0.8545454545454545,
+        "recall": 0.8138528138528138,
+        "f1-score": 0.8337028824833703,
+        "support": 231.0
+      },
+      "Amanita porphyria": {
+        "precision": 0.7926829268292683,
+        "recall": 0.6565656565656566,
+        "f1-score": 0.7182320441988951,
+        "support": 99.0
+      },
+      "Amanita regalis": {
+        "precision": 0.5,
+        "recall": 0.2,
+        "f1-score": 0.2857142857142857,
+        "support": 5.0
+      },
+      "Amanita rubescens": {
+        "precision": 0.8359073359073359,
+        "recall": 0.8557312252964426,
+        "f1-score": 0.845703125,
+        "support": 506.0
+      },
+      "Amanita simulans": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Amanita submembranacea": {
+        "precision": 0.375,
+        "recall": 0.75,
+        "f1-score": 0.5,
+        "support": 4.0
+      },
+      "Amanita vaginata": {
+        "precision": 0.4444444444444444,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.5,
+        "support": 7.0
+      },
+      "Amanita virosa": {
+        "precision": 0.6701030927835051,
+        "recall": 0.8227848101265823,
+        "f1-score": 0.7386363636363636,
+        "support": 79.0
+      },
+      "Boletus edulis": {
+        "precision": 0.8177083333333334,
+        "recall": 0.8198433420365535,
+        "f1-score": 0.81877444589309,
+        "support": 383.0
+      },
+      "Boletus pinophilus": {
+        "precision": 0.7037037037037037,
+        "recall": 0.4634146341463415,
+        "f1-score": 0.5588235294117647,
+        "support": 41.0
+      },
+      "Boletus reticulatus": {
+        "precision": 0.5944055944055944,
+        "recall": 0.6910569105691057,
+        "f1-score": 0.6390977443609023,
+        "support": 123.0
+      },
+      "Clitocybe agrestis": {
+        "precision": 0.5384615384615384,
+        "recall": 0.4666666666666667,
+        "f1-score": 0.5,
+        "support": 15.0
+      },
+      "Clitocybe amarescens": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5.0
+      },
+      "Clitocybe barbularum": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Clitocybe costata": {
+        "precision": 0.3,
+        "recall": 0.5,
+        "f1-score": 0.375,
+        "support": 6.0
+      },
+      "Clitocybe diatreta": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Clitocybe fragrans": {
+        "precision": 0.8109756097560976,
+        "recall": 0.8364779874213837,
+        "f1-score": 0.8235294117647058,
+        "support": 159.0
+      },
+      "Clitocybe metachroa": {
+        "precision": 0.3333333333333333,
+        "recall": 0.5333333333333333,
+        "f1-score": 0.41025641025641024,
+        "support": 15.0
+      },
+      "Clitocybe nebularis": {
+        "precision": 0.8761061946902655,
+        "recall": 0.9295774647887324,
+        "f1-score": 0.9020501138952164,
+        "support": 213.0
+      },
+      "Clitocybe obsoleta": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Clitocybe odora": {
+        "precision": 0.896551724137931,
+        "recall": 0.8,
+        "f1-score": 0.8455284552845529,
+        "support": 65.0
+      },
+      "Clitocybe phaeophthalma": {
+        "precision": 0.6666666666666666,
+        "recall": 0.4444444444444444,
+        "f1-score": 0.5333333333333333,
+        "support": 9.0
+      },
+      "Clitocybe phyllophila": {
+        "precision": 0.6774193548387096,
+        "recall": 0.7,
+        "f1-score": 0.6885245901639344,
+        "support": 30.0
+      },
+      "Clitocybe rivulosa": {
+        "precision": 0.75,
+        "recall": 0.8181818181818182,
+        "f1-score": 0.782608695652174,
+        "support": 33.0
+      },
+      "Clitocybe subspadicea": {
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1-score": 0.3333333333333333,
+        "support": 5.0
+      },
+      "Clitocybe vibecina": {
+        "precision": 0.4,
+        "recall": 0.2857142857142857,
+        "f1-score": 0.3333333333333333,
+        "support": 7.0
+      },
+      "Mycena abramsii": {
+        "precision": 0.14285714285714285,
+        "recall": 0.2,
+        "f1-score": 0.16666666666666666,
+        "support": 10.0
+      },
+      "Mycena acicula": {
+        "precision": 0.9393939393939394,
+        "recall": 0.8378378378378378,
+        "f1-score": 0.8857142857142857,
+        "support": 37.0
+      },
+      "Mycena aetites": {
+        "precision": 0.6888888888888889,
+        "recall": 0.6458333333333334,
+        "f1-score": 0.6666666666666666,
+        "support": 48.0
+      },
+      "Mycena albidolilacea": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena amicta": {
+        "precision": 0.2727272727272727,
+        "recall": 0.25,
+        "f1-score": 0.2608695652173913,
+        "support": 12.0
+      },
+      "Mycena arcangeliana": {
+        "precision": 0.4827586206896552,
+        "recall": 0.42424242424242425,
+        "f1-score": 0.45161290322580644,
+        "support": 33.0
+      },
+      "Mycena aurantiomarginata": {
+        "precision": 1.0,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.7272727272727273,
+        "support": 7.0
+      },
+      "Mycena belliae": {
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1-score": 0.3333333333333333,
+        "support": 2.0
+      },
+      "Mycena bulbosa": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 2.0
+      },
+      "Mycena capillaripes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 7.0
+      },
+      "Mycena chlorantha": {
+        "precision": 0.5454545454545454,
+        "recall": 0.6,
+        "f1-score": 0.5714285714285714,
+        "support": 10.0
+      },
+      "Mycena cinerella": {
+        "precision": 0.3333333333333333,
+        "recall": 0.625,
+        "f1-score": 0.43478260869565216,
+        "support": 8.0
+      },
+      "Mycena citrinomarginata": {
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1-score": 0.13333333333333333,
+        "support": 10.0
+      },
+      "Mycena clavicularis": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "Mycena clavularis": {
+        "precision": 0.42857142857142855,
+        "recall": 0.375,
+        "f1-score": 0.4,
+        "support": 16.0
+      },
+      "Mycena concolor": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena crocata": {
+        "precision": 0.9014084507042254,
+        "recall": 0.9142857142857143,
+        "f1-score": 0.9078014184397163,
+        "support": 140.0
+      },
+      "Mycena epipterygia": {
+        "precision": 0.7830188679245284,
+        "recall": 0.8736842105263158,
+        "f1-score": 0.8258706467661692,
+        "support": 95.0
+      },
+      "Mycena erubescens": {
+        "precision": 0.25,
+        "recall": 0.125,
+        "f1-score": 0.16666666666666666,
+        "support": 8.0
+      },
+      "Mycena filopes": {
+        "precision": 0.23076923076923078,
+        "recall": 0.4,
+        "f1-score": 0.2926829268292683,
+        "support": 15.0
+      },
+      "Mycena flavescens": {
+        "precision": 0.5333333333333333,
+        "recall": 0.25806451612903225,
+        "f1-score": 0.34782608695652173,
+        "support": 31.0
+      },
+      "Mycena galericulata": {
+        "precision": 0.6581196581196581,
+        "recall": 0.8369565217391305,
+        "f1-score": 0.7368421052631579,
+        "support": 184.0
+      },
+      "Mycena galopus": {
+        "precision": 0.484375,
+        "recall": 0.5535714285714286,
+        "f1-score": 0.5166666666666667,
+        "support": 56.0
+      },
+      "Mycena haematopus": {
+        "precision": 0.8698630136986302,
+        "recall": 0.8758620689655172,
+        "f1-score": 0.872852233676976,
+        "support": 145.0
+      },
+      "Mycena inclinata": {
+        "precision": 0.5483870967741935,
+        "recall": 0.5151515151515151,
+        "f1-score": 0.53125,
+        "support": 33.0
+      },
+      "Mycena juniperina": {
+        "precision": 0.7777777777777778,
+        "recall": 0.6363636363636364,
+        "f1-score": 0.7,
+        "support": 11.0
+      },
+      "Mycena latifolia": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena leptocephala": {
+        "precision": 0.5238095238095238,
+        "recall": 0.3235294117647059,
+        "f1-score": 0.4,
+        "support": 34.0
+      },
+      "Mycena luteovariegata": {
+        "precision": 0.9333333333333333,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7777777777777778,
+        "support": 21.0
+      },
+      "Mycena maculata": {
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.5,
+        "support": 3.0
+      },
+      "Mycena megaspora": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena meliigena": {
+        "precision": 0.6296296296296297,
+        "recall": 0.8947368421052632,
+        "f1-score": 0.7391304347826086,
+        "support": 19.0
+      },
+      "Mycena metata": {
+        "precision": 0.5294117647058824,
+        "recall": 0.5142857142857142,
+        "f1-score": 0.5217391304347826,
+        "support": 35.0
+      },
+      "Mycena mirata": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena mucor": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena olivaceomarginata": {
+        "precision": 0.5897435897435898,
+        "recall": 0.8846153846153846,
+        "f1-score": 0.7076923076923077,
+        "support": 26.0
+      },
+      "Mycena pearsoniana": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena pelianthina": {
+        "precision": 0.9285714285714286,
+        "recall": 0.8425925925925926,
+        "f1-score": 0.883495145631068,
+        "support": 108.0
+      },
+      "Mycena picta": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1.0
+      },
+      "Mycena polyadelpha": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Mycena polygramma": {
+        "precision": 0.4666666666666667,
+        "recall": 0.5384615384615384,
+        "f1-score": 0.5,
+        "support": 39.0
+      },
+      "Mycena pseudocorticola": {
+        "precision": 0.8421052631578947,
+        "recall": 0.7619047619047619,
+        "f1-score": 0.8,
+        "support": 42.0
+      },
+      "Mycena pseudopicta": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 4.0
+      },
+      "Mycena pterigena": {
+        "precision": 0.5555555555555556,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.6666666666666666,
+        "support": 6.0
+      },
+      "Mycena purpureofusca": {
+        "precision": 0.5,
+        "recall": 0.2857142857142857,
+        "f1-score": 0.36363636363636365,
+        "support": 7.0
+      },
+      "Mycena renati": {
+        "precision": 0.8529411764705882,
+        "recall": 0.8055555555555556,
+        "f1-score": 0.8285714285714286,
+        "support": 36.0
+      },
+      "Mycena rosea": {
+        "precision": 0.9139784946236559,
+        "recall": 0.96045197740113,
+        "f1-score": 0.9366391184573003,
+        "support": 177.0
+      },
+      "Mycena rosella": {
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1-score": 0.9230769230769231,
+        "support": 6.0
+      },
+      "Mycena rubromarginata": {
+        "precision": 0.26666666666666666,
+        "recall": 0.3076923076923077,
+        "f1-score": 0.2857142857142857,
+        "support": 13.0
+      },
+      "Mycena sanguinolenta": {
+        "precision": 0.7843137254901961,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7207207207207207,
+        "support": 60.0
+      },
+      "Mycena scirpicola": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena silvae-nigrae": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "Mycena smithiana": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "Mycena stipata": {
+        "precision": 0.6875,
+        "recall": 0.5,
+        "f1-score": 0.5789473684210527,
+        "support": 22.0
+      },
+      "Mycena stylobates": {
+        "precision": 0.6666666666666666,
+        "recall": 0.36363636363636365,
+        "f1-score": 0.47058823529411764,
+        "support": 11.0
+      },
+      "Mycena tenerrima": {
+        "precision": 0.47368421052631576,
+        "recall": 0.36,
+        "f1-score": 0.4090909090909091,
+        "support": 25.0
+      },
+      "Mycena tintinnabulum": {
+        "precision": 0.6666666666666666,
+        "recall": 0.8,
+        "f1-score": 0.7272727272727273,
+        "support": 50.0
+      },
+      "Mycena vitilis": {
+        "precision": 0.5283018867924528,
+        "recall": 0.5384615384615384,
+        "f1-score": 0.5333333333333333,
+        "support": 52.0
+      },
+      "Mycena vulgaris": {
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3333333333333333,
+        "support": 3.0
+      },
+      "Mycena xantholeuca": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 6.0
+      },
+      "Mycena zephirus": {
+        "precision": 0.6666666666666666,
+        "recall": 0.48484848484848486,
+        "f1-score": 0.5614035087719298,
+        "support": 33.0
+      },
+      "Russula acrifolia": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "Russula adusta": {
+        "precision": 0.8556149732620321,
+        "recall": 0.8791208791208791,
+        "f1-score": 0.8672086720867209,
+        "support": 182.0
+      },
+      "Russula aeruginea": {
+        "precision": 0.58,
+        "recall": 0.5178571428571429,
+        "f1-score": 0.5471698113207547,
+        "support": 56.0
+      },
+      "Russula albonigra": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Russula alnetorum": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "Russula amoenolens": {
+        "precision": 0.36666666666666664,
+        "recall": 0.36666666666666664,
+        "f1-score": 0.36666666666666664,
+        "support": 30.0
+      },
+      "Russula anthracina": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "Russula aquosa": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "Russula atropurpurea": {
+        "precision": 0.46875,
+        "recall": 0.4838709677419355,
+        "f1-score": 0.47619047619047616,
+        "support": 31.0
+      },
+      "Russula atrorubens": {
+        "precision": 0.3,
+        "recall": 0.2727272727272727,
+        "f1-score": 0.2857142857142857,
+        "support": 11.0
+      },
+      "Russula aurea": {
+        "precision": 0.6,
+        "recall": 0.5,
+        "f1-score": 0.5454545454545454,
+        "support": 6.0
+      },
+      "Russula aurora": {
+        "precision": 0.15789473684210525,
+        "recall": 0.23076923076923078,
+        "f1-score": 0.1875,
+        "support": 13.0
+      },
+      "Russula betularum": {
+        "precision": 0.6666666666666666,
+        "recall": 0.5531914893617021,
+        "f1-score": 0.6046511627906976,
+        "support": 47.0
+      },
+      "Russula brunneoviolacea": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5.0
+      },
+      "Russula caerulea": {
+        "precision": 0.375,
+        "recall": 0.375,
+        "f1-score": 0.375,
+        "support": 8.0
+      },
+      "Russula carpini": {
+        "precision": 0.2,
+        "recall": 0.06666666666666667,
+        "f1-score": 0.1,
+        "support": 15.0
+      },
+      "Russula cessans": {
+        "precision": 0.35714285714285715,
+        "recall": 0.4166666666666667,
+        "f1-score": 0.38461538461538464,
+        "support": 24.0
+      },
+      "Russula chloroides": {
+        "precision": 0.37254901960784315,
+        "recall": 0.7307692307692307,
+        "f1-score": 0.4935064935064935,
+        "support": 26.0
+      },
+      "Russula claroflava": {
+        "precision": 0.9636363636363636,
+        "recall": 0.7910447761194029,
+        "f1-score": 0.8688524590163934,
+        "support": 67.0
+      },
+      "Russula clavipes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Russula cuprea": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 11.0
+      },
+      "Russula curtipes": {
+        "precision": 0.75,
+        "recall": 0.25,
+        "f1-score": 0.375,
+        "support": 12.0
+      },
+      "Russula cyanoxantha": {
+        "precision": 0.696969696969697,
+        "recall": 0.5897435897435898,
+        "f1-score": 0.6388888888888888,
+        "support": 78.0
+      },
+      "Russula decolorans": {
+        "precision": 0.46153846153846156,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.5454545454545454,
+        "support": 27.0
+      },
+      "Russula delica": {
+        "precision": 0.42857142857142855,
+        "recall": 0.14285714285714285,
+        "f1-score": 0.21428571428571427,
+        "support": 21.0
+      },
+      "Russula densifolia": {
+        "precision": 0.3,
+        "recall": 0.4,
+        "f1-score": 0.34285714285714286,
+        "support": 15.0
+      },
+      "Russula depallens": {
+        "precision": 0.45098039215686275,
+        "recall": 0.5111111111111111,
+        "f1-score": 0.4791666666666667,
+        "support": 45.0
+      },
+      "Russula emetica": {
+        "precision": 0.25,
+        "recall": 0.35294117647058826,
+        "f1-score": 0.2926829268292683,
+        "support": 17.0
+      },
+      "Russula emeticicolor": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Russula faginea": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 7.0
+      },
+      "Russula farinipes": {
+        "precision": 0.2,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.25,
+        "support": 6.0
+      },
+      "Russula faustiana": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Russula fellea": {
+        "precision": 0.6363636363636364,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6511627906976745,
+        "support": 63.0
+      },
+      "Russula foetens": {
+        "precision": 0.7321428571428571,
+        "recall": 0.5324675324675324,
+        "f1-score": 0.6165413533834586,
+        "support": 77.0
+      },
+      "Russula fragilis": {
+        "precision": 0.5681818181818182,
+        "recall": 0.6097560975609756,
+        "f1-score": 0.5882352941176471,
+        "support": 41.0
+      },
+      "Russula gracillima": {
+        "precision": 1.0,
+        "recall": 0.12,
+        "f1-score": 0.21428571428571427,
+        "support": 25.0
+      },
+      "Russula grata": {
+        "precision": 0.23076923076923078,
+        "recall": 0.5454545454545454,
+        "f1-score": 0.32432432432432434,
+        "support": 22.0
+      },
+      "Russula graveolens": {
+        "precision": 0.42857142857142855,
+        "recall": 0.5625,
+        "f1-score": 0.4864864864864865,
+        "support": 16.0
+      },
+      "Russula grisea": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 8.0
+      },
+      "Russula heterophylla": {
+        "precision": 0.5238095238095238,
+        "recall": 0.44,
+        "f1-score": 0.4782608695652174,
+        "support": 25.0
+      },
+      "Russula illota": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 12.0
+      },
+      "Russula insignis": {
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1-score": 0.4,
+        "support": 5.0
+      },
+      "Russula integra": {
+        "precision": 0.5555555555555556,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.4166666666666667,
+        "support": 15.0
+      },
+      "Russula ionochlora": {
+        "precision": 0.21739130434782608,
+        "recall": 0.4166666666666667,
+        "f1-score": 0.2857142857142857,
+        "support": 12.0
+      },
+      "Russula laccata": {
+        "precision": 0.8,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7272727272727273,
+        "support": 6.0
+      },
+      "Russula laeta": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Russula luteotacta": {
+        "precision": 0.4,
+        "recall": 0.2222222222222222,
+        "f1-score": 0.2857142857142857,
+        "support": 9.0
+      },
+      "Russula maculata": {
+        "precision": 0.2,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.18181818181818182,
+        "support": 6.0
+      },
+      "Russula melliolens": {
+        "precision": 0.2,
+        "recall": 0.125,
+        "f1-score": 0.15384615384615385,
+        "support": 8.0
+      },
+      "Russula melzeri": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 6.0
+      },
+      "Russula mustelina": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Russula nauseosa": {
+        "precision": 0.43333333333333335,
+        "recall": 0.5909090909090909,
+        "f1-score": 0.5,
+        "support": 22.0
+      },
+      "Russula nitida": {
+        "precision": 0.2962962962962963,
+        "recall": 0.4,
+        "f1-score": 0.3404255319148936,
+        "support": 20.0
+      },
+      "Russula nobilis": {
+        "precision": 0.5416666666666666,
+        "recall": 0.5531914893617021,
+        "f1-score": 0.5473684210526316,
+        "support": 47.0
+      },
+      "Russula ochroleuca": {
+        "precision": 0.8154506437768241,
+        "recall": 0.811965811965812,
+        "f1-score": 0.8137044967880086,
+        "support": 234.0
+      },
+      "Russula odorata": {
+        "precision": 0.6785714285714286,
+        "recall": 0.6129032258064516,
+        "f1-score": 0.6440677966101694,
+        "support": 31.0
+      },
+      "Russula olivacea": {
+        "precision": 0.6304347826086957,
+        "recall": 0.7631578947368421,
+        "f1-score": 0.6904761904761905,
+        "support": 38.0
+      },
+      "Russula paludosa": {
+        "precision": 0.6666666666666666,
+        "recall": 0.775,
+        "f1-score": 0.7167630057803468,
+        "support": 80.0
+      },
+      "Russula parazurea": {
+        "precision": 0.2222222222222222,
+        "recall": 0.1,
+        "f1-score": 0.13793103448275862,
+        "support": 20.0
+      },
+      "Russula pelargonia": {
+        "precision": 0.3333333333333333,
+        "recall": 0.07692307692307693,
+        "f1-score": 0.125,
+        "support": 13.0
+      },
+      "Russula pseudointegra": {
+        "precision": 0.43478260869565216,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.5405405405405406,
+        "support": 14.0
+      },
+      "Russula puellaris": {
+        "precision": 0.5294117647058824,
+        "recall": 0.42857142857142855,
+        "f1-score": 0.47368421052631576,
+        "support": 21.0
+      },
+      "Russula puellula": {
+        "precision": 0.5,
+        "recall": 0.125,
+        "f1-score": 0.2,
+        "support": 8.0
+      },
+      "Russula queletii": {
+        "precision": 0.7419354838709677,
+        "recall": 0.647887323943662,
+        "f1-score": 0.6917293233082706,
+        "support": 71.0
+      },
+      "Russula recondita": {
+        "precision": 0.6914893617021277,
+        "recall": 0.5963302752293578,
+        "f1-score": 0.6403940886699507,
+        "support": 109.0
+      },
+      "Russula rhodopus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5.0
+      },
+      "Russula risigallina": {
+        "precision": 0.4444444444444444,
+        "recall": 0.41379310344827586,
+        "f1-score": 0.42857142857142855,
+        "support": 29.0
+      },
+      "Russula romellii": {
+        "precision": 0.42105263157894735,
+        "recall": 0.8,
+        "f1-score": 0.5517241379310345,
+        "support": 10.0
+      },
+      "Russula rosea": {
+        "precision": 0.6792452830188679,
+        "recall": 0.7058823529411765,
+        "f1-score": 0.6923076923076923,
+        "support": 51.0
+      },
+      "Russula roseoaurantia": {
+        "precision": 0.14285714285714285,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.15384615384615385,
+        "support": 6.0
+      },
+      "Russula sanguinea": {
+        "precision": 0.75,
+        "recall": 0.5294117647058824,
+        "f1-score": 0.6206896551724138,
+        "support": 17.0
+      },
+      "Russula sardonia": {
+        "precision": 0.6190476190476191,
+        "recall": 0.48148148148148145,
+        "f1-score": 0.5416666666666666,
+        "support": 27.0
+      },
+      "Russula seperina": {
+        "precision": 0.8,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7272727272727273,
+        "support": 6.0
+      },
+      "Russula silvestris": {
+        "precision": 0.1935483870967742,
+        "recall": 0.375,
+        "f1-score": 0.2553191489361702,
+        "support": 16.0
+      },
+      "Russula solaris": {
+        "precision": 0.6304347826086957,
+        "recall": 0.7073170731707317,
+        "f1-score": 0.6666666666666666,
+        "support": 41.0
+      },
+      "Russula sororia": {
+        "precision": 0.2,
+        "recall": 0.18181818181818182,
+        "f1-score": 0.19047619047619047,
+        "support": 11.0
+      },
+      "Russula subfoetens": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Russula subrubens": {
+        "precision": 0.14285714285714285,
+        "recall": 0.25,
+        "f1-score": 0.18181818181818182,
+        "support": 4.0
+      },
+      "Russula turci": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Russula velenovskyi": {
+        "precision": 0.47368421052631576,
+        "recall": 0.4864864864864865,
+        "f1-score": 0.48,
+        "support": 37.0
+      },
+      "Russula versicolor": {
+        "precision": 0.7857142857142857,
+        "recall": 0.36666666666666664,
+        "f1-score": 0.5,
+        "support": 30.0
+      },
+      "Russula vesca": {
+        "precision": 0.6842105263157895,
+        "recall": 0.6902654867256637,
+        "f1-score": 0.6872246696035242,
+        "support": 113.0
+      },
+      "Russula veternosa": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 7.0
+      },
+      "Russula vinosa": {
+        "precision": 0.42857142857142855,
+        "recall": 0.25,
+        "f1-score": 0.3157894736842105,
+        "support": 12.0
+      },
+      "Russula violeipes": {
+        "precision": 0.8064516129032258,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.7575757575757576,
+        "support": 35.0
+      },
+      "Russula virescens": {
+        "precision": 0.7037037037037037,
+        "recall": 0.7450980392156863,
+        "f1-score": 0.7238095238095238,
+        "support": 51.0
+      },
+      "Russula viscida": {
+        "precision": 0.25,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.2,
+        "support": 6.0
+      },
+      "Russula xerampelina": {
+        "precision": 0.7162162162162162,
+        "recall": 0.7162162162162162,
+        "f1-score": 0.7162162162162162,
+        "support": 74.0
+      },
+      "accuracy": 0.7029003470500743,
+      "macro avg": {
+        "precision": 0.4522528603328095,
+        "recall": 0.4244709215908618,
+        "f1-score": 0.4223997540391266,
+        "support": 8068.0
+      },
+      "weighted avg": {
+        "precision": 0.7145617983460628,
+        "recall": 0.7029003470500743,
+        "f1-score": 0.7012701747802033,
+        "support": 8068.0
+      }
+    }
+  },
+  "ViT+metadata + CE": {
+    "accuracy": 0.7222359940505702,
+    "roc_auc": 0.991532312568131,
+    "macro_precision": 0.46424332337165797,
+    "macro_recall": 0.4457101682803015,
+    "macro_f1": 0.44297840688428786,
+    "report": {
+      "Agaricus altipes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Agaricus arvensis": {
+        "precision": 0.49504950495049505,
+        "recall": 0.6756756756756757,
+        "f1-score": 0.5714285714285714,
+        "support": 74.0
+      },
+      "Agaricus augustus": {
+        "precision": 0.7901234567901234,
+        "recall": 0.7852760736196319,
+        "f1-score": 0.7876923076923077,
+        "support": 163.0
+      },
+      "Agaricus bernardii": {
+        "precision": 0.6428571428571429,
+        "recall": 0.47368421052631576,
+        "f1-score": 0.5454545454545454,
+        "support": 19.0
+      },
+      "Agaricus bisporus": {
+        "precision": 0.2,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.25,
+        "support": 3.0
+      },
+      "Agaricus bitorquis": {
+        "precision": 0.7833333333333333,
+        "recall": 0.7121212121212122,
+        "f1-score": 0.746031746031746,
+        "support": 66.0
+      },
+      "Agaricus bohusii": {
+        "precision": 0.5555555555555556,
+        "recall": 0.35714285714285715,
+        "f1-score": 0.43478260869565216,
+        "support": 14.0
+      },
+      "Agaricus brunneolus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "Agaricus campestris": {
+        "precision": 0.48717948717948717,
+        "recall": 0.6551724137931034,
+        "f1-score": 0.5588235294117647,
+        "support": 58.0
+      },
+      "Agaricus crocodilinus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 13.0
+      },
+      "Agaricus cupreobrunneus": {
+        "precision": 0.2,
+        "recall": 0.5,
+        "f1-score": 0.2857142857142857,
+        "support": 2.0
+      },
+      "Agaricus depauperatus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "Agaricus devoniensis": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Agaricus dulcidulus": {
+        "precision": 0.06666666666666667,
+        "recall": 0.5,
+        "f1-score": 0.11764705882352941,
+        "support": 2.0
+      },
+      "Agaricus impudicus": {
+        "precision": 0.7241379310344828,
+        "recall": 0.7159090909090909,
+        "f1-score": 0.72,
+        "support": 88.0
+      },
+      "Agaricus langei": {
+        "precision": 0.16666666666666666,
+        "recall": 0.07142857142857142,
+        "f1-score": 0.1,
+        "support": 14.0
+      },
+      "Agaricus lanipes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Agaricus litoralis": {
+        "precision": 0.3076923076923077,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.4,
+        "support": 7.0
+      },
+      "Agaricus moelleri": {
+        "precision": 0.7142857142857143,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.45454545454545453,
+        "support": 15.0
+      },
+      "Agaricus subfloccosus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Agaricus subperonatus": {
+        "precision": 0.4444444444444444,
+        "recall": 0.4,
+        "f1-score": 0.42105263157894735,
+        "support": 10.0
+      },
+      "Agaricus sylvaticus": {
+        "precision": 0.4782608695652174,
+        "recall": 0.4074074074074074,
+        "f1-score": 0.44,
+        "support": 27.0
+      },
+      "Agaricus sylvicola": {
+        "precision": 0.6756756756756757,
+        "recall": 0.6410256410256411,
+        "f1-score": 0.6578947368421053,
+        "support": 78.0
+      },
+      "Agaricus xanthodermus": {
+        "precision": 0.74,
+        "recall": 0.7070063694267515,
+        "f1-score": 0.7231270358306189,
+        "support": 157.0
+      },
+      "Amanita ceciliae": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6666666666666666,
+        "support": 18.0
+      },
+      "Amanita citrina": {
+        "precision": 0.8380281690140845,
+        "recall": 0.5776699029126213,
+        "f1-score": 0.6839080459770115,
+        "support": 206.0
+      },
+      "Amanita crocea": {
+        "precision": 0.8064516129032258,
+        "recall": 0.6944444444444444,
+        "f1-score": 0.746268656716418,
+        "support": 36.0
+      },
+      "Amanita franchetii": {
+        "precision": 0.8571428571428571,
+        "recall": 0.35294117647058826,
+        "f1-score": 0.5,
+        "support": 17.0
+      },
+      "Amanita fulva": {
+        "precision": 0.8797250859106529,
+        "recall": 0.9110320284697508,
+        "f1-score": 0.8951048951048951,
+        "support": 281.0
+      },
+      "Amanita gemmata": {
+        "precision": 0.6,
+        "recall": 0.5769230769230769,
+        "f1-score": 0.5882352941176471,
+        "support": 26.0
+      },
+      "Amanita huijsmanii": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "Amanita lividopallescens": {
+        "precision": 0.375,
+        "recall": 0.75,
+        "f1-score": 0.5,
+        "support": 4.0
+      },
+      "Amanita muscaria": {
+        "precision": 0.9692307692307692,
+        "recall": 0.9692307692307692,
+        "f1-score": 0.9692307692307692,
+        "support": 260.0
+      },
+      "Amanita olivaceogrisea": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "Amanita pantherina": {
+        "precision": 0.738255033557047,
+        "recall": 0.8148148148148148,
+        "f1-score": 0.7746478873239436,
+        "support": 135.0
+      },
+      "Amanita phalloides": {
+        "precision": 0.8930232558139535,
+        "recall": 0.8311688311688312,
+        "f1-score": 0.8609865470852018,
+        "support": 231.0
+      },
+      "Amanita porphyria": {
+        "precision": 0.7578947368421053,
+        "recall": 0.7272727272727273,
+        "f1-score": 0.7422680412371134,
+        "support": 99.0
+      },
+      "Amanita regalis": {
+        "precision": 0.5,
+        "recall": 0.2,
+        "f1-score": 0.2857142857142857,
+        "support": 5.0
+      },
+      "Amanita rubescens": {
+        "precision": 0.8474903474903475,
+        "recall": 0.8675889328063241,
+        "f1-score": 0.857421875,
+        "support": 506.0
+      },
+      "Amanita simulans": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Amanita submembranacea": {
+        "precision": 0.18181818181818182,
+        "recall": 0.5,
+        "f1-score": 0.26666666666666666,
+        "support": 4.0
+      },
+      "Amanita vaginata": {
+        "precision": 0.2857142857142857,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.38095238095238093,
+        "support": 7.0
+      },
+      "Amanita virosa": {
+        "precision": 0.6938775510204082,
+        "recall": 0.8607594936708861,
+        "f1-score": 0.768361581920904,
+        "support": 79.0
+      },
+      "Boletus edulis": {
+        "precision": 0.8282051282051283,
+        "recall": 0.8433420365535248,
+        "f1-score": 0.8357050452781372,
+        "support": 383.0
+      },
+      "Boletus pinophilus": {
+        "precision": 0.8214285714285714,
+        "recall": 0.5609756097560976,
+        "f1-score": 0.6666666666666666,
+        "support": 41.0
+      },
+      "Boletus reticulatus": {
+        "precision": 0.6370370370370371,
+        "recall": 0.6991869918699187,
+        "f1-score": 0.6666666666666666,
+        "support": 123.0
+      },
+      "Clitocybe agrestis": {
+        "precision": 0.4,
+        "recall": 0.26666666666666666,
+        "f1-score": 0.32,
+        "support": 15.0
+      },
+      "Clitocybe amarescens": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1-score": 0.8,
+        "support": 5.0
+      },
+      "Clitocybe barbularum": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Clitocybe costata": {
+        "precision": 0.6,
+        "recall": 0.5,
+        "f1-score": 0.5454545454545454,
+        "support": 6.0
+      },
+      "Clitocybe diatreta": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Clitocybe fragrans": {
+        "precision": 0.8322981366459627,
+        "recall": 0.8427672955974843,
+        "f1-score": 0.8375,
+        "support": 159.0
+      },
+      "Clitocybe metachroa": {
+        "precision": 0.391304347826087,
+        "recall": 0.6,
+        "f1-score": 0.47368421052631576,
+        "support": 15.0
+      },
+      "Clitocybe nebularis": {
+        "precision": 0.8869565217391304,
+        "recall": 0.9577464788732394,
+        "f1-score": 0.9209932279909706,
+        "support": 213.0
+      },
+      "Clitocybe obsoleta": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Clitocybe odora": {
+        "precision": 0.9642857142857143,
+        "recall": 0.8307692307692308,
+        "f1-score": 0.8925619834710744,
+        "support": 65.0
+      },
+      "Clitocybe phaeophthalma": {
+        "precision": 0.4,
+        "recall": 0.2222222222222222,
+        "f1-score": 0.2857142857142857,
+        "support": 9.0
+      },
+      "Clitocybe phyllophila": {
+        "precision": 0.7575757575757576,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.7936507936507936,
+        "support": 30.0
+      },
+      "Clitocybe rivulosa": {
+        "precision": 0.6904761904761905,
+        "recall": 0.8787878787878788,
+        "f1-score": 0.7733333333333333,
+        "support": 33.0
+      },
+      "Clitocybe subspadicea": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5.0
+      },
+      "Clitocybe vibecina": {
+        "precision": 0.375,
+        "recall": 0.42857142857142855,
+        "f1-score": 0.4,
+        "support": 7.0
+      },
+      "Mycena abramsii": {
+        "precision": 0.14285714285714285,
+        "recall": 0.1,
+        "f1-score": 0.11764705882352941,
+        "support": 10.0
+      },
+      "Mycena acicula": {
+        "precision": 0.967741935483871,
+        "recall": 0.8108108108108109,
+        "f1-score": 0.8823529411764706,
+        "support": 37.0
+      },
+      "Mycena aetites": {
+        "precision": 0.7272727272727273,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6956521739130435,
+        "support": 48.0
+      },
+      "Mycena albidolilacea": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena amicta": {
+        "precision": 0.3,
+        "recall": 0.25,
+        "f1-score": 0.2727272727272727,
+        "support": 12.0
+      },
+      "Mycena arcangeliana": {
+        "precision": 0.6060606060606061,
+        "recall": 0.6060606060606061,
+        "f1-score": 0.6060606060606061,
+        "support": 33.0
+      },
+      "Mycena aurantiomarginata": {
+        "precision": 1.0,
+        "recall": 0.42857142857142855,
+        "f1-score": 0.6,
+        "support": 7.0
+      },
+      "Mycena belliae": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1-score": 0.6666666666666666,
+        "support": 2.0
+      },
+      "Mycena bulbosa": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Mycena capillaripes": {
+        "precision": 0.375,
+        "recall": 0.42857142857142855,
+        "f1-score": 0.4,
+        "support": 7.0
+      },
+      "Mycena chlorantha": {
+        "precision": 0.8181818181818182,
+        "recall": 0.9,
+        "f1-score": 0.8571428571428571,
+        "support": 10.0
+      },
+      "Mycena cinerella": {
+        "precision": 0.4166666666666667,
+        "recall": 0.625,
+        "f1-score": 0.5,
+        "support": 8.0
+      },
+      "Mycena citrinomarginata": {
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1-score": 0.1,
+        "support": 10.0
+      },
+      "Mycena clavicularis": {
+        "precision": 0.5,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.4,
+        "support": 3.0
+      },
+      "Mycena clavularis": {
+        "precision": 0.2727272727272727,
+        "recall": 0.1875,
+        "f1-score": 0.2222222222222222,
+        "support": 16.0
+      },
+      "Mycena concolor": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena crocata": {
+        "precision": 0.903448275862069,
+        "recall": 0.9357142857142857,
+        "f1-score": 0.9192982456140351,
+        "support": 140.0
+      },
+      "Mycena epipterygia": {
+        "precision": 0.865979381443299,
+        "recall": 0.8842105263157894,
+        "f1-score": 0.875,
+        "support": 95.0
+      },
+      "Mycena erubescens": {
+        "precision": 0.375,
+        "recall": 0.375,
+        "f1-score": 0.375,
+        "support": 8.0
+      },
+      "Mycena filopes": {
+        "precision": 0.3076923076923077,
+        "recall": 0.26666666666666666,
+        "f1-score": 0.2857142857142857,
+        "support": 15.0
+      },
+      "Mycena flavescens": {
+        "precision": 0.5555555555555556,
+        "recall": 0.3225806451612903,
+        "f1-score": 0.40816326530612246,
+        "support": 31.0
+      },
+      "Mycena galericulata": {
+        "precision": 0.7794117647058824,
+        "recall": 0.8641304347826086,
+        "f1-score": 0.8195876288659794,
+        "support": 184.0
+      },
+      "Mycena galopus": {
+        "precision": 0.532258064516129,
+        "recall": 0.5892857142857143,
+        "f1-score": 0.559322033898305,
+        "support": 56.0
+      },
+      "Mycena haematopus": {
+        "precision": 0.8823529411764706,
+        "recall": 0.9310344827586207,
+        "f1-score": 0.9060402684563759,
+        "support": 145.0
+      },
+      "Mycena inclinata": {
+        "precision": 0.5806451612903226,
+        "recall": 0.5454545454545454,
+        "f1-score": 0.5625,
+        "support": 33.0
+      },
+      "Mycena juniperina": {
+        "precision": 1.0,
+        "recall": 0.9090909090909091,
+        "f1-score": 0.9523809523809523,
+        "support": 11.0
+      },
+      "Mycena latifolia": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena leptocephala": {
+        "precision": 0.35294117647058826,
+        "recall": 0.35294117647058826,
+        "f1-score": 0.35294117647058826,
+        "support": 34.0
+      },
+      "Mycena luteovariegata": {
+        "precision": 1.0,
+        "recall": 0.6190476190476191,
+        "f1-score": 0.7647058823529411,
+        "support": 21.0
+      },
+      "Mycena maculata": {
+        "precision": 0.5,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.4,
+        "support": 3.0
+      },
+      "Mycena megaspora": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena meliigena": {
+        "precision": 0.8181818181818182,
+        "recall": 0.9473684210526315,
+        "f1-score": 0.8780487804878049,
+        "support": 19.0
+      },
+      "Mycena metata": {
+        "precision": 0.52,
+        "recall": 0.37142857142857144,
+        "f1-score": 0.43333333333333335,
+        "support": 35.0
+      },
+      "Mycena mirata": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena mucor": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena olivaceomarginata": {
+        "precision": 0.6111111111111112,
+        "recall": 0.8461538461538461,
+        "f1-score": 0.7096774193548387,
+        "support": 26.0
+      },
+      "Mycena pearsoniana": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena pelianthina": {
+        "precision": 0.9375,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.8823529411764706,
+        "support": 108.0
+      },
+      "Mycena picta": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1.0
+      },
+      "Mycena polyadelpha": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Mycena polygramma": {
+        "precision": 0.4444444444444444,
+        "recall": 0.5128205128205128,
+        "f1-score": 0.47619047619047616,
+        "support": 39.0
+      },
+      "Mycena pseudocorticola": {
+        "precision": 0.7450980392156863,
+        "recall": 0.9047619047619048,
+        "f1-score": 0.8172043010752689,
+        "support": 42.0
+      },
+      "Mycena pseudopicta": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1-score": 0.8571428571428571,
+        "support": 4.0
+      },
+      "Mycena pterigena": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1-score": 0.8571428571428571,
+        "support": 6.0
+      },
+      "Mycena purpureofusca": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 7.0
+      },
+      "Mycena renati": {
+        "precision": 0.9411764705882353,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.9142857142857143,
+        "support": 36.0
+      },
+      "Mycena rosea": {
+        "precision": 0.9337016574585635,
+        "recall": 0.9548022598870056,
+        "f1-score": 0.9441340782122905,
+        "support": 177.0
+      },
+      "Mycena rosella": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "Mycena rubromarginata": {
+        "precision": 0.26666666666666666,
+        "recall": 0.3076923076923077,
+        "f1-score": 0.2857142857142857,
+        "support": 13.0
+      },
+      "Mycena sanguinolenta": {
+        "precision": 0.7222222222222222,
+        "recall": 0.65,
+        "f1-score": 0.6842105263157895,
+        "support": 60.0
+      },
+      "Mycena scirpicola": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena silvae-nigrae": {
+        "precision": 0.6666666666666666,
+        "recall": 0.5,
+        "f1-score": 0.5714285714285714,
+        "support": 4.0
+      },
+      "Mycena smithiana": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "Mycena stipata": {
+        "precision": 0.7777777777777778,
+        "recall": 0.6363636363636364,
+        "f1-score": 0.7,
+        "support": 22.0
+      },
+      "Mycena stylobates": {
+        "precision": 0.7142857142857143,
+        "recall": 0.45454545454545453,
+        "f1-score": 0.5555555555555556,
+        "support": 11.0
+      },
+      "Mycena tenerrima": {
+        "precision": 0.6,
+        "recall": 0.48,
+        "f1-score": 0.5333333333333333,
+        "support": 25.0
+      },
+      "Mycena tintinnabulum": {
+        "precision": 0.8333333333333334,
+        "recall": 0.8,
+        "f1-score": 0.8163265306122449,
+        "support": 50.0
+      },
+      "Mycena vitilis": {
+        "precision": 0.4696969696969697,
+        "recall": 0.5961538461538461,
+        "f1-score": 0.5254237288135594,
+        "support": 52.0
+      },
+      "Mycena vulgaris": {
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3333333333333333,
+        "support": 3.0
+      },
+      "Mycena xantholeuca": {
+        "precision": 0.5,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.25,
+        "support": 6.0
+      },
+      "Mycena zephirus": {
+        "precision": 0.7096774193548387,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6875,
+        "support": 33.0
+      },
+      "Russula acrifolia": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "Russula adusta": {
+        "precision": 0.903954802259887,
+        "recall": 0.8791208791208791,
+        "f1-score": 0.8913649025069638,
+        "support": 182.0
+      },
+      "Russula aeruginea": {
+        "precision": 0.6326530612244898,
+        "recall": 0.5535714285714286,
+        "f1-score": 0.5904761904761905,
+        "support": 56.0
+      },
+      "Russula albonigra": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Russula alnetorum": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "Russula amoenolens": {
+        "precision": 0.5,
+        "recall": 0.36666666666666664,
+        "f1-score": 0.4230769230769231,
+        "support": 30.0
+      },
+      "Russula anthracina": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "Russula aquosa": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "Russula atropurpurea": {
+        "precision": 0.3953488372093023,
+        "recall": 0.5483870967741935,
+        "f1-score": 0.4594594594594595,
+        "support": 31.0
+      },
+      "Russula atrorubens": {
+        "precision": 0.42857142857142855,
+        "recall": 0.2727272727272727,
+        "f1-score": 0.3333333333333333,
+        "support": 11.0
+      },
+      "Russula aurea": {
+        "precision": 0.75,
+        "recall": 0.5,
+        "f1-score": 0.6,
+        "support": 6.0
+      },
+      "Russula aurora": {
+        "precision": 0.20689655172413793,
+        "recall": 0.46153846153846156,
+        "f1-score": 0.2857142857142857,
+        "support": 13.0
+      },
+      "Russula betularum": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6808510638297872,
+        "f1-score": 0.6736842105263158,
+        "support": 47.0
+      },
+      "Russula brunneoviolacea": {
+        "precision": 0.25,
+        "recall": 0.2,
+        "f1-score": 0.2222222222222222,
+        "support": 5.0
+      },
+      "Russula caerulea": {
+        "precision": 0.2857142857142857,
+        "recall": 0.25,
+        "f1-score": 0.26666666666666666,
+        "support": 8.0
+      },
+      "Russula carpini": {
+        "precision": 0.3333333333333333,
+        "recall": 0.13333333333333333,
+        "f1-score": 0.19047619047619047,
+        "support": 15.0
+      },
+      "Russula cessans": {
+        "precision": 0.3448275862068966,
+        "recall": 0.4166666666666667,
+        "f1-score": 0.37735849056603776,
+        "support": 24.0
+      },
+      "Russula chloroides": {
+        "precision": 0.5,
+        "recall": 0.6538461538461539,
+        "f1-score": 0.5666666666666667,
+        "support": 26.0
+      },
+      "Russula claroflava": {
+        "precision": 0.8125,
+        "recall": 0.7761194029850746,
+        "f1-score": 0.7938931297709924,
+        "support": 67.0
+      },
+      "Russula clavipes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Russula cuprea": {
+        "precision": 0.125,
+        "recall": 0.09090909090909091,
+        "f1-score": 0.10526315789473684,
+        "support": 11.0
+      },
+      "Russula curtipes": {
+        "precision": 0.3333333333333333,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.2222222222222222,
+        "support": 12.0
+      },
+      "Russula cyanoxantha": {
+        "precision": 0.5280898876404494,
+        "recall": 0.6025641025641025,
+        "f1-score": 0.562874251497006,
+        "support": 78.0
+      },
+      "Russula decolorans": {
+        "precision": 0.7083333333333334,
+        "recall": 0.6296296296296297,
+        "f1-score": 0.6666666666666666,
+        "support": 27.0
+      },
+      "Russula delica": {
+        "precision": 0.5833333333333334,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.42424242424242425,
+        "support": 21.0
+      },
+      "Russula densifolia": {
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1-score": 0.6,
+        "support": 15.0
+      },
+      "Russula depallens": {
+        "precision": 0.47540983606557374,
+        "recall": 0.6444444444444445,
+        "f1-score": 0.5471698113207547,
+        "support": 45.0
+      },
+      "Russula emetica": {
+        "precision": 0.3548387096774194,
+        "recall": 0.6470588235294118,
+        "f1-score": 0.4583333333333333,
+        "support": 17.0
+      },
+      "Russula emeticicolor": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Russula faginea": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 7.0
+      },
+      "Russula farinipes": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6666666666666666,
+        "support": 6.0
+      },
+      "Russula faustiana": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Russula fellea": {
+        "precision": 0.7647058823529411,
+        "recall": 0.6190476190476191,
+        "f1-score": 0.6842105263157895,
+        "support": 63.0
+      },
+      "Russula foetens": {
+        "precision": 0.6388888888888888,
+        "recall": 0.5974025974025974,
+        "f1-score": 0.6174496644295302,
+        "support": 77.0
+      },
+      "Russula fragilis": {
+        "precision": 0.58,
+        "recall": 0.7073170731707317,
+        "f1-score": 0.6373626373626373,
+        "support": 41.0
+      },
+      "Russula gracillima": {
+        "precision": 0.7142857142857143,
+        "recall": 0.2,
+        "f1-score": 0.3125,
+        "support": 25.0
+      },
+      "Russula grata": {
+        "precision": 0.16129032258064516,
+        "recall": 0.22727272727272727,
+        "f1-score": 0.18867924528301888,
+        "support": 22.0
+      },
+      "Russula graveolens": {
+        "precision": 0.1875,
+        "recall": 0.375,
+        "f1-score": 0.25,
+        "support": 16.0
+      },
+      "Russula grisea": {
+        "precision": 0.1111111111111111,
+        "recall": 0.125,
+        "f1-score": 0.11764705882352941,
+        "support": 8.0
+      },
+      "Russula heterophylla": {
+        "precision": 0.45454545454545453,
+        "recall": 0.4,
+        "f1-score": 0.425531914893617,
+        "support": 25.0
+      },
+      "Russula illota": {
+        "precision": 0.38461538461538464,
+        "recall": 0.4166666666666667,
+        "f1-score": 0.4,
+        "support": 12.0
+      },
+      "Russula insignis": {
+        "precision": 0.5,
+        "recall": 0.2,
+        "f1-score": 0.2857142857142857,
+        "support": 5.0
+      },
+      "Russula integra": {
+        "precision": 0.5833333333333334,
+        "recall": 0.4666666666666667,
+        "f1-score": 0.5185185185185185,
+        "support": 15.0
+      },
+      "Russula ionochlora": {
+        "precision": 0.3125,
+        "recall": 0.4166666666666667,
+        "f1-score": 0.35714285714285715,
+        "support": 12.0
+      },
+      "Russula laccata": {
+        "precision": 0.2222222222222222,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.26666666666666666,
+        "support": 6.0
+      },
+      "Russula laeta": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Russula luteotacta": {
+        "precision": 0.375,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.35294117647058826,
+        "support": 9.0
+      },
+      "Russula maculata": {
+        "precision": 0.16666666666666666,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.16666666666666666,
+        "support": 6.0
+      },
+      "Russula melliolens": {
+        "precision": 0.25,
+        "recall": 0.125,
+        "f1-score": 0.16666666666666666,
+        "support": 8.0
+      },
+      "Russula melzeri": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 6.0
+      },
+      "Russula mustelina": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 2.0
+      },
+      "Russula nauseosa": {
+        "precision": 0.5652173913043478,
+        "recall": 0.5909090909090909,
+        "f1-score": 0.5777777777777777,
+        "support": 22.0
+      },
+      "Russula nitida": {
+        "precision": 0.3684210526315789,
+        "recall": 0.35,
+        "f1-score": 0.358974358974359,
+        "support": 20.0
+      },
+      "Russula nobilis": {
+        "precision": 0.5932203389830508,
+        "recall": 0.7446808510638298,
+        "f1-score": 0.660377358490566,
+        "support": 47.0
+      },
+      "Russula ochroleuca": {
+        "precision": 0.7848605577689243,
+        "recall": 0.8418803418803419,
+        "f1-score": 0.8123711340206186,
+        "support": 234.0
+      },
+      "Russula odorata": {
+        "precision": 0.6071428571428571,
+        "recall": 0.5483870967741935,
+        "f1-score": 0.576271186440678,
+        "support": 31.0
+      },
+      "Russula olivacea": {
+        "precision": 0.84375,
+        "recall": 0.7105263157894737,
+        "f1-score": 0.7714285714285715,
+        "support": 38.0
+      },
+      "Russula paludosa": {
+        "precision": 0.7411764705882353,
+        "recall": 0.7875,
+        "f1-score": 0.7636363636363637,
+        "support": 80.0
+      },
+      "Russula parazurea": {
+        "precision": 0.1111111111111111,
+        "recall": 0.05,
+        "f1-score": 0.06896551724137931,
+        "support": 20.0
+      },
+      "Russula pelargonia": {
+        "precision": 0.25,
+        "recall": 0.07692307692307693,
+        "f1-score": 0.11764705882352941,
+        "support": 13.0
+      },
+      "Russula pseudointegra": {
+        "precision": 0.6666666666666666,
+        "recall": 0.42857142857142855,
+        "f1-score": 0.5217391304347826,
+        "support": 14.0
+      },
+      "Russula puellaris": {
+        "precision": 0.4,
+        "recall": 0.38095238095238093,
+        "f1-score": 0.3902439024390244,
+        "support": 21.0
+      },
+      "Russula puellula": {
+        "precision": 0.16666666666666666,
+        "recall": 0.125,
+        "f1-score": 0.14285714285714285,
+        "support": 8.0
+      },
+      "Russula queletii": {
+        "precision": 0.725,
+        "recall": 0.8169014084507042,
+        "f1-score": 0.7682119205298014,
+        "support": 71.0
+      },
+      "Russula recondita": {
+        "precision": 0.6186440677966102,
+        "recall": 0.6697247706422018,
+        "f1-score": 0.6431718061674009,
+        "support": 109.0
+      },
+      "Russula rhodopus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5.0
+      },
+      "Russula risigallina": {
+        "precision": 0.5161290322580645,
+        "recall": 0.5517241379310345,
+        "f1-score": 0.5333333333333333,
+        "support": 29.0
+      },
+      "Russula romellii": {
+        "precision": 0.4444444444444444,
+        "recall": 0.8,
+        "f1-score": 0.5714285714285714,
+        "support": 10.0
+      },
+      "Russula rosea": {
+        "precision": 0.5932203389830508,
+        "recall": 0.6862745098039216,
+        "f1-score": 0.6363636363636364,
+        "support": 51.0
+      },
+      "Russula roseoaurantia": {
+        "precision": 0.75,
+        "recall": 0.5,
+        "f1-score": 0.6,
+        "support": 6.0
+      },
+      "Russula sanguinea": {
+        "precision": 0.6875,
+        "recall": 0.6470588235294118,
+        "f1-score": 0.6666666666666666,
+        "support": 17.0
+      },
+      "Russula sardonia": {
+        "precision": 0.6666666666666666,
+        "recall": 0.4444444444444444,
+        "f1-score": 0.5333333333333333,
+        "support": 27.0
+      },
+      "Russula seperina": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6666666666666666,
+        "support": 6.0
+      },
+      "Russula silvestris": {
+        "precision": 0.21428571428571427,
+        "recall": 0.1875,
+        "f1-score": 0.2,
+        "support": 16.0
+      },
+      "Russula solaris": {
+        "precision": 0.6222222222222222,
+        "recall": 0.6829268292682927,
+        "f1-score": 0.6511627906976745,
+        "support": 41.0
+      },
+      "Russula sororia": {
+        "precision": 0.25,
+        "recall": 0.18181818181818182,
+        "f1-score": 0.21052631578947367,
+        "support": 11.0
+      },
+      "Russula subfoetens": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Russula subrubens": {
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1-score": 0.75,
+        "support": 4.0
+      },
+      "Russula turci": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Russula velenovskyi": {
+        "precision": 0.5714285714285714,
+        "recall": 0.5405405405405406,
+        "f1-score": 0.5555555555555556,
+        "support": 37.0
+      },
+      "Russula versicolor": {
+        "precision": 0.5238095238095238,
+        "recall": 0.36666666666666664,
+        "f1-score": 0.43137254901960786,
+        "support": 30.0
+      },
+      "Russula vesca": {
+        "precision": 0.6532258064516129,
+        "recall": 0.7168141592920354,
+        "f1-score": 0.6835443037974683,
+        "support": 113.0
+      },
+      "Russula veternosa": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 7.0
+      },
+      "Russula vinosa": {
+        "precision": 0.7142857142857143,
+        "recall": 0.4166666666666667,
+        "f1-score": 0.5263157894736842,
+        "support": 12.0
+      },
+      "Russula violeipes": {
+        "precision": 0.696969696969697,
+        "recall": 0.6571428571428571,
+        "f1-score": 0.6764705882352942,
+        "support": 35.0
+      },
+      "Russula virescens": {
+        "precision": 0.8222222222222222,
+        "recall": 0.7254901960784313,
+        "f1-score": 0.7708333333333334,
+        "support": 51.0
+      },
+      "Russula viscida": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 6.0
+      },
+      "Russula xerampelina": {
+        "precision": 0.7105263157894737,
+        "recall": 0.7297297297297297,
+        "f1-score": 0.72,
+        "support": 74.0
+      },
+      "accuracy": 0.7222359940505702,
+      "macro avg": {
+        "precision": 0.46424332337165797,
+        "recall": 0.4457101682803015,
+        "f1-score": 0.44297840688428786,
+        "support": 8068.0
+      },
+      "weighted avg": {
+        "precision": 0.7260238087499178,
+        "recall": 0.7222359940505702,
+        "f1-score": 0.7189036798536074,
+        "support": 8068.0
+      }
+    }
+  },
+  "ViT+metadata + Focal": {
+    "accuracy": 0.7198810114030739,
+    "roc_auc": 0.9919372355114942,
+    "macro_precision": 0.48023291973393817,
+    "macro_recall": 0.4358153303316186,
+    "macro_f1": 0.4413848014225476,
+    "report": {
+      "Agaricus altipes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Agaricus arvensis": {
+        "precision": 0.5161290322580645,
+        "recall": 0.6486486486486487,
+        "f1-score": 0.5748502994011976,
+        "support": 74.0
+      },
+      "Agaricus augustus": {
+        "precision": 0.8012820512820513,
+        "recall": 0.7668711656441718,
+        "f1-score": 0.7836990595611285,
+        "support": 163.0
+      },
+      "Agaricus bernardii": {
+        "precision": 0.6153846153846154,
+        "recall": 0.42105263157894735,
+        "f1-score": 0.5,
+        "support": 19.0
+      },
+      "Agaricus bisporus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "Agaricus bitorquis": {
+        "precision": 0.8,
+        "recall": 0.7878787878787878,
+        "f1-score": 0.7938931297709924,
+        "support": 66.0
+      },
+      "Agaricus bohusii": {
+        "precision": 1.0,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.7272727272727273,
+        "support": 14.0
+      },
+      "Agaricus brunneolus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "Agaricus campestris": {
+        "precision": 0.5542168674698795,
+        "recall": 0.7931034482758621,
+        "f1-score": 0.6524822695035462,
+        "support": 58.0
+      },
+      "Agaricus crocodilinus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 13.0
+      },
+      "Agaricus cupreobrunneus": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 2.0
+      },
+      "Agaricus depauperatus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "Agaricus devoniensis": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Agaricus dulcidulus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Agaricus impudicus": {
+        "precision": 0.6774193548387096,
+        "recall": 0.7159090909090909,
+        "f1-score": 0.6961325966850829,
+        "support": 88.0
+      },
+      "Agaricus langei": {
+        "precision": 0.07692307692307693,
+        "recall": 0.07142857142857142,
+        "f1-score": 0.07407407407407407,
+        "support": 14.0
+      },
+      "Agaricus lanipes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Agaricus litoralis": {
+        "precision": 0.4,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.47058823529411764,
+        "support": 7.0
+      },
+      "Agaricus moelleri": {
+        "precision": 0.7,
+        "recall": 0.4666666666666667,
+        "f1-score": 0.56,
+        "support": 15.0
+      },
+      "Agaricus subfloccosus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Agaricus subperonatus": {
+        "precision": 0.45454545454545453,
+        "recall": 0.5,
+        "f1-score": 0.47619047619047616,
+        "support": 10.0
+      },
+      "Agaricus sylvaticus": {
+        "precision": 0.6666666666666666,
+        "recall": 0.5185185185185185,
+        "f1-score": 0.5833333333333334,
+        "support": 27.0
+      },
+      "Agaricus sylvicola": {
+        "precision": 0.6891891891891891,
+        "recall": 0.6538461538461539,
+        "f1-score": 0.6710526315789473,
+        "support": 78.0
+      },
+      "Agaricus xanthodermus": {
+        "precision": 0.7677419354838709,
+        "recall": 0.7579617834394905,
+        "f1-score": 0.7628205128205128,
+        "support": 157.0
+      },
+      "Amanita ceciliae": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6666666666666666,
+        "support": 18.0
+      },
+      "Amanita citrina": {
+        "precision": 0.8472222222222222,
+        "recall": 0.5922330097087378,
+        "f1-score": 0.6971428571428572,
+        "support": 206.0
+      },
+      "Amanita crocea": {
+        "precision": 0.8387096774193549,
+        "recall": 0.7222222222222222,
+        "f1-score": 0.7761194029850746,
+        "support": 36.0
+      },
+      "Amanita franchetii": {
+        "precision": 0.7142857142857143,
+        "recall": 0.29411764705882354,
+        "f1-score": 0.4166666666666667,
+        "support": 17.0
+      },
+      "Amanita fulva": {
+        "precision": 0.8801369863013698,
+        "recall": 0.9145907473309609,
+        "f1-score": 0.8970331588132635,
+        "support": 281.0
+      },
+      "Amanita gemmata": {
+        "precision": 0.5,
+        "recall": 0.6153846153846154,
+        "f1-score": 0.5517241379310345,
+        "support": 26.0
+      },
+      "Amanita huijsmanii": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "Amanita lividopallescens": {
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1-score": 0.75,
+        "support": 4.0
+      },
+      "Amanita muscaria": {
+        "precision": 0.943609022556391,
+        "recall": 0.9653846153846154,
+        "f1-score": 0.9543726235741445,
+        "support": 260.0
+      },
+      "Amanita olivaceogrisea": {
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.5,
+        "support": 3.0
+      },
+      "Amanita pantherina": {
+        "precision": 0.8110236220472441,
+        "recall": 0.762962962962963,
+        "f1-score": 0.7862595419847328,
+        "support": 135.0
+      },
+      "Amanita phalloides": {
+        "precision": 0.8297872340425532,
+        "recall": 0.8441558441558441,
+        "f1-score": 0.8369098712446352,
+        "support": 231.0
+      },
+      "Amanita porphyria": {
+        "precision": 0.7395833333333334,
+        "recall": 0.7171717171717171,
+        "f1-score": 0.7282051282051282,
+        "support": 99.0
+      },
+      "Amanita regalis": {
+        "precision": 0.25,
+        "recall": 0.2,
+        "f1-score": 0.2222222222222222,
+        "support": 5.0
+      },
+      "Amanita rubescens": {
+        "precision": 0.8541666666666666,
+        "recall": 0.8913043478260869,
+        "f1-score": 0.8723404255319149,
+        "support": 506.0
+      },
+      "Amanita simulans": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Amanita submembranacea": {
+        "precision": 0.42857142857142855,
+        "recall": 0.75,
+        "f1-score": 0.5454545454545454,
+        "support": 4.0
+      },
+      "Amanita vaginata": {
+        "precision": 0.3,
+        "recall": 0.42857142857142855,
+        "f1-score": 0.35294117647058826,
+        "support": 7.0
+      },
+      "Amanita virosa": {
+        "precision": 0.673469387755102,
+        "recall": 0.8354430379746836,
+        "f1-score": 0.7457627118644068,
+        "support": 79.0
+      },
+      "Boletus edulis": {
+        "precision": 0.8095238095238095,
+        "recall": 0.8433420365535248,
+        "f1-score": 0.8260869565217391,
+        "support": 383.0
+      },
+      "Boletus pinophilus": {
+        "precision": 0.8260869565217391,
+        "recall": 0.4634146341463415,
+        "f1-score": 0.59375,
+        "support": 41.0
+      },
+      "Boletus reticulatus": {
+        "precision": 0.6554621848739496,
+        "recall": 0.6341463414634146,
+        "f1-score": 0.6446280991735537,
+        "support": 123.0
+      },
+      "Clitocybe agrestis": {
+        "precision": 0.46153846153846156,
+        "recall": 0.4,
+        "f1-score": 0.42857142857142855,
+        "support": 15.0
+      },
+      "Clitocybe amarescens": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 5.0
+      },
+      "Clitocybe barbularum": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Clitocybe costata": {
+        "precision": 0.375,
+        "recall": 0.5,
+        "f1-score": 0.42857142857142855,
+        "support": 6.0
+      },
+      "Clitocybe diatreta": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Clitocybe fragrans": {
+        "precision": 0.8103448275862069,
+        "recall": 0.8867924528301887,
+        "f1-score": 0.8468468468468469,
+        "support": 159.0
+      },
+      "Clitocybe metachroa": {
+        "precision": 0.35294117647058826,
+        "recall": 0.4,
+        "f1-score": 0.375,
+        "support": 15.0
+      },
+      "Clitocybe nebularis": {
+        "precision": 0.8432203389830508,
+        "recall": 0.9342723004694836,
+        "f1-score": 0.8864142538975501,
+        "support": 213.0
+      },
+      "Clitocybe obsoleta": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Clitocybe odora": {
+        "precision": 0.8909090909090909,
+        "recall": 0.7538461538461538,
+        "f1-score": 0.8166666666666667,
+        "support": 65.0
+      },
+      "Clitocybe phaeophthalma": {
+        "precision": 1.0,
+        "recall": 0.1111111111111111,
+        "f1-score": 0.2,
+        "support": 9.0
+      },
+      "Clitocybe phyllophila": {
+        "precision": 0.6875,
+        "recall": 0.7333333333333333,
+        "f1-score": 0.7096774193548387,
+        "support": 30.0
+      },
+      "Clitocybe rivulosa": {
+        "precision": 0.8181818181818182,
+        "recall": 0.8181818181818182,
+        "f1-score": 0.8181818181818182,
+        "support": 33.0
+      },
+      "Clitocybe subspadicea": {
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1-score": 0.3333333333333333,
+        "support": 5.0
+      },
+      "Clitocybe vibecina": {
+        "precision": 0.4444444444444444,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.5,
+        "support": 7.0
+      },
+      "Mycena abramsii": {
+        "precision": 0.09090909090909091,
+        "recall": 0.1,
+        "f1-score": 0.09523809523809523,
+        "support": 10.0
+      },
+      "Mycena acicula": {
+        "precision": 0.967741935483871,
+        "recall": 0.8108108108108109,
+        "f1-score": 0.8823529411764706,
+        "support": 37.0
+      },
+      "Mycena aetites": {
+        "precision": 0.7380952380952381,
+        "recall": 0.6458333333333334,
+        "f1-score": 0.6888888888888889,
+        "support": 48.0
+      },
+      "Mycena albidolilacea": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena amicta": {
+        "precision": 0.16666666666666666,
+        "recall": 0.08333333333333333,
+        "f1-score": 0.1111111111111111,
+        "support": 12.0
+      },
+      "Mycena arcangeliana": {
+        "precision": 0.5588235294117647,
+        "recall": 0.5757575757575758,
+        "f1-score": 0.5671641791044776,
+        "support": 33.0
+      },
+      "Mycena aurantiomarginata": {
+        "precision": 1.0,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.7272727272727273,
+        "support": 7.0
+      },
+      "Mycena belliae": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1-score": 0.8,
+        "support": 2.0
+      },
+      "Mycena bulbosa": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 2.0
+      },
+      "Mycena capillaripes": {
+        "precision": 0.2857142857142857,
+        "recall": 0.2857142857142857,
+        "f1-score": 0.2857142857142857,
+        "support": 7.0
+      },
+      "Mycena chlorantha": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 10.0
+      },
+      "Mycena cinerella": {
+        "precision": 0.6,
+        "recall": 0.375,
+        "f1-score": 0.46153846153846156,
+        "support": 8.0
+      },
+      "Mycena citrinomarginata": {
+        "precision": 0.25,
+        "recall": 0.2,
+        "f1-score": 0.2222222222222222,
+        "support": 10.0
+      },
+      "Mycena clavicularis": {
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3333333333333333,
+        "support": 3.0
+      },
+      "Mycena clavularis": {
+        "precision": 0.5,
+        "recall": 0.3125,
+        "f1-score": 0.38461538461538464,
+        "support": 16.0
+      },
+      "Mycena concolor": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena crocata": {
+        "precision": 0.9041095890410958,
+        "recall": 0.9428571428571428,
+        "f1-score": 0.9230769230769231,
+        "support": 140.0
+      },
+      "Mycena epipterygia": {
+        "precision": 0.8556701030927835,
+        "recall": 0.8736842105263158,
+        "f1-score": 0.8645833333333334,
+        "support": 95.0
+      },
+      "Mycena erubescens": {
+        "precision": 0.3333333333333333,
+        "recall": 0.25,
+        "f1-score": 0.2857142857142857,
+        "support": 8.0
+      },
+      "Mycena filopes": {
+        "precision": 0.3,
+        "recall": 0.4,
+        "f1-score": 0.34285714285714286,
+        "support": 15.0
+      },
+      "Mycena flavescens": {
+        "precision": 0.3684210526315789,
+        "recall": 0.22580645161290322,
+        "f1-score": 0.28,
+        "support": 31.0
+      },
+      "Mycena galericulata": {
+        "precision": 0.7361111111111112,
+        "recall": 0.8641304347826086,
+        "f1-score": 0.795,
+        "support": 184.0
+      },
+      "Mycena galopus": {
+        "precision": 0.5384615384615384,
+        "recall": 0.5,
+        "f1-score": 0.5185185185185185,
+        "support": 56.0
+      },
+      "Mycena haematopus": {
+        "precision": 0.8758169934640523,
+        "recall": 0.9241379310344827,
+        "f1-score": 0.8993288590604027,
+        "support": 145.0
+      },
+      "Mycena inclinata": {
+        "precision": 0.5,
+        "recall": 0.48484848484848486,
+        "f1-score": 0.49230769230769234,
+        "support": 33.0
+      },
+      "Mycena juniperina": {
+        "precision": 0.8888888888888888,
+        "recall": 0.7272727272727273,
+        "f1-score": 0.8,
+        "support": 11.0
+      },
+      "Mycena latifolia": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena leptocephala": {
+        "precision": 0.29411764705882354,
+        "recall": 0.4411764705882353,
+        "f1-score": 0.35294117647058826,
+        "support": 34.0
+      },
+      "Mycena luteovariegata": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.8,
+        "support": 21.0
+      },
+      "Mycena maculata": {
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.5,
+        "support": 3.0
+      },
+      "Mycena megaspora": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena meliigena": {
+        "precision": 0.6428571428571429,
+        "recall": 0.9473684210526315,
+        "f1-score": 0.7659574468085106,
+        "support": 19.0
+      },
+      "Mycena metata": {
+        "precision": 0.4444444444444444,
+        "recall": 0.45714285714285713,
+        "f1-score": 0.4507042253521127,
+        "support": 35.0
+      },
+      "Mycena mirata": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena mucor": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena olivaceomarginata": {
+        "precision": 0.5862068965517241,
+        "recall": 0.6538461538461539,
+        "f1-score": 0.6181818181818182,
+        "support": 26.0
+      },
+      "Mycena pearsoniana": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena pelianthina": {
+        "precision": 0.967391304347826,
+        "recall": 0.8240740740740741,
+        "f1-score": 0.89,
+        "support": 108.0
+      },
+      "Mycena picta": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1.0
+      },
+      "Mycena polyadelpha": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Mycena polygramma": {
+        "precision": 0.5428571428571428,
+        "recall": 0.48717948717948717,
+        "f1-score": 0.5135135135135135,
+        "support": 39.0
+      },
+      "Mycena pseudocorticola": {
+        "precision": 0.8,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.8275862068965517,
+        "support": 42.0
+      },
+      "Mycena pseudopicta": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "Mycena pterigena": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.9090909090909091,
+        "support": 6.0
+      },
+      "Mycena purpureofusca": {
+        "precision": 0.3333333333333333,
+        "recall": 0.14285714285714285,
+        "f1-score": 0.2,
+        "support": 7.0
+      },
+      "Mycena renati": {
+        "precision": 0.96875,
+        "recall": 0.8611111111111112,
+        "f1-score": 0.9117647058823529,
+        "support": 36.0
+      },
+      "Mycena rosea": {
+        "precision": 0.9392265193370166,
+        "recall": 0.96045197740113,
+        "f1-score": 0.9497206703910615,
+        "support": 177.0
+      },
+      "Mycena rosella": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "Mycena rubromarginata": {
+        "precision": 0.35714285714285715,
+        "recall": 0.38461538461538464,
+        "f1-score": 0.37037037037037035,
+        "support": 13.0
+      },
+      "Mycena sanguinolenta": {
+        "precision": 0.7058823529411765,
+        "recall": 0.6,
+        "f1-score": 0.6486486486486487,
+        "support": 60.0
+      },
+      "Mycena scirpicola": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena silvae-nigrae": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1-score": 0.5,
+        "support": 4.0
+      },
+      "Mycena smithiana": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "Mycena stipata": {
+        "precision": 0.8,
+        "recall": 0.5454545454545454,
+        "f1-score": 0.6486486486486487,
+        "support": 22.0
+      },
+      "Mycena stylobates": {
+        "precision": 0.42857142857142855,
+        "recall": 0.2727272727272727,
+        "f1-score": 0.3333333333333333,
+        "support": 11.0
+      },
+      "Mycena tenerrima": {
+        "precision": 0.42857142857142855,
+        "recall": 0.48,
+        "f1-score": 0.4528301886792453,
+        "support": 25.0
+      },
+      "Mycena tintinnabulum": {
+        "precision": 0.7321428571428571,
+        "recall": 0.82,
+        "f1-score": 0.7735849056603774,
+        "support": 50.0
+      },
+      "Mycena vitilis": {
+        "precision": 0.47540983606557374,
+        "recall": 0.5576923076923077,
+        "f1-score": 0.5132743362831859,
+        "support": 52.0
+      },
+      "Mycena vulgaris": {
+        "precision": 0.25,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.2857142857142857,
+        "support": 3.0
+      },
+      "Mycena xantholeuca": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 6.0
+      },
+      "Mycena zephirus": {
+        "precision": 0.6875,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.676923076923077,
+        "support": 33.0
+      },
+      "Russula acrifolia": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "Russula adusta": {
+        "precision": 0.8549222797927462,
+        "recall": 0.9065934065934066,
+        "f1-score": 0.88,
+        "support": 182.0
+      },
+      "Russula aeruginea": {
+        "precision": 0.6458333333333334,
+        "recall": 0.5535714285714286,
+        "f1-score": 0.5961538461538461,
+        "support": 56.0
+      },
+      "Russula albonigra": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Russula alnetorum": {
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.5,
+        "support": 3.0
+      },
+      "Russula amoenolens": {
+        "precision": 0.5357142857142857,
+        "recall": 0.5,
+        "f1-score": 0.5172413793103449,
+        "support": 30.0
+      },
+      "Russula anthracina": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "Russula aquosa": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "Russula atropurpurea": {
+        "precision": 0.38461538461538464,
+        "recall": 0.4838709677419355,
+        "f1-score": 0.42857142857142855,
+        "support": 31.0
+      },
+      "Russula atrorubens": {
+        "precision": 0.25,
+        "recall": 0.18181818181818182,
+        "f1-score": 0.21052631578947367,
+        "support": 11.0
+      },
+      "Russula aurea": {
+        "precision": 0.8,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7272727272727273,
+        "support": 6.0
+      },
+      "Russula aurora": {
+        "precision": 0.25,
+        "recall": 0.46153846153846156,
+        "f1-score": 0.32432432432432434,
+        "support": 13.0
+      },
+      "Russula betularum": {
+        "precision": 0.7428571428571429,
+        "recall": 0.5531914893617021,
+        "f1-score": 0.6341463414634146,
+        "support": 47.0
+      },
+      "Russula brunneoviolacea": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5.0
+      },
+      "Russula caerulea": {
+        "precision": 0.6666666666666666,
+        "recall": 0.5,
+        "f1-score": 0.5714285714285714,
+        "support": 8.0
+      },
+      "Russula carpini": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 15.0
+      },
+      "Russula cessans": {
+        "precision": 0.35714285714285715,
+        "recall": 0.4166666666666667,
+        "f1-score": 0.38461538461538464,
+        "support": 24.0
+      },
+      "Russula chloroides": {
+        "precision": 0.42424242424242425,
+        "recall": 0.5384615384615384,
+        "f1-score": 0.4745762711864407,
+        "support": 26.0
+      },
+      "Russula claroflava": {
+        "precision": 0.7887323943661971,
+        "recall": 0.835820895522388,
+        "f1-score": 0.8115942028985508,
+        "support": 67.0
+      },
+      "Russula clavipes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Russula cuprea": {
+        "precision": 0.2,
+        "recall": 0.18181818181818182,
+        "f1-score": 0.19047619047619047,
+        "support": 11.0
+      },
+      "Russula curtipes": {
+        "precision": 0.6666666666666666,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.26666666666666666,
+        "support": 12.0
+      },
+      "Russula cyanoxantha": {
+        "precision": 0.5125,
+        "recall": 0.5256410256410257,
+        "f1-score": 0.5189873417721519,
+        "support": 78.0
+      },
+      "Russula decolorans": {
+        "precision": 0.6129032258064516,
+        "recall": 0.7037037037037037,
+        "f1-score": 0.6551724137931034,
+        "support": 27.0
+      },
+      "Russula delica": {
+        "precision": 0.42857142857142855,
+        "recall": 0.2857142857142857,
+        "f1-score": 0.34285714285714286,
+        "support": 21.0
+      },
+      "Russula densifolia": {
+        "precision": 0.3684210526315789,
+        "recall": 0.4666666666666667,
+        "f1-score": 0.4117647058823529,
+        "support": 15.0
+      },
+      "Russula depallens": {
+        "precision": 0.48333333333333334,
+        "recall": 0.6444444444444445,
+        "f1-score": 0.5523809523809524,
+        "support": 45.0
+      },
+      "Russula emetica": {
+        "precision": 0.5,
+        "recall": 0.6470588235294118,
+        "f1-score": 0.5641025641025641,
+        "support": 17.0
+      },
+      "Russula emeticicolor": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Russula faginea": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 7.0
+      },
+      "Russula farinipes": {
+        "precision": 0.6,
+        "recall": 0.5,
+        "f1-score": 0.5454545454545454,
+        "support": 6.0
+      },
+      "Russula faustiana": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Russula fellea": {
+        "precision": 0.8125,
+        "recall": 0.6190476190476191,
+        "f1-score": 0.7027027027027027,
+        "support": 63.0
+      },
+      "Russula foetens": {
+        "precision": 0.6571428571428571,
+        "recall": 0.5974025974025974,
+        "f1-score": 0.6258503401360545,
+        "support": 77.0
+      },
+      "Russula fragilis": {
+        "precision": 0.5686274509803921,
+        "recall": 0.7073170731707317,
+        "f1-score": 0.6304347826086957,
+        "support": 41.0
+      },
+      "Russula gracillima": {
+        "precision": 0.6666666666666666,
+        "recall": 0.08,
+        "f1-score": 0.14285714285714285,
+        "support": 25.0
+      },
+      "Russula grata": {
+        "precision": 0.2,
+        "recall": 0.3181818181818182,
+        "f1-score": 0.24561403508771928,
+        "support": 22.0
+      },
+      "Russula graveolens": {
+        "precision": 0.16,
+        "recall": 0.25,
+        "f1-score": 0.1951219512195122,
+        "support": 16.0
+      },
+      "Russula grisea": {
+        "precision": 0.2,
+        "recall": 0.125,
+        "f1-score": 0.15384615384615385,
+        "support": 8.0
+      },
+      "Russula heterophylla": {
+        "precision": 0.45454545454545453,
+        "recall": 0.4,
+        "f1-score": 0.425531914893617,
+        "support": 25.0
+      },
+      "Russula illota": {
+        "precision": 0.38461538461538464,
+        "recall": 0.4166666666666667,
+        "f1-score": 0.4,
+        "support": 12.0
+      },
+      "Russula insignis": {
+        "precision": 0.3333333333333333,
+        "recall": 0.4,
+        "f1-score": 0.36363636363636365,
+        "support": 5.0
+      },
+      "Russula integra": {
+        "precision": 0.4666666666666667,
+        "recall": 0.4666666666666667,
+        "f1-score": 0.4666666666666667,
+        "support": 15.0
+      },
+      "Russula ionochlora": {
+        "precision": 0.15789473684210525,
+        "recall": 0.25,
+        "f1-score": 0.1935483870967742,
+        "support": 12.0
+      },
+      "Russula laccata": {
+        "precision": 0.2857142857142857,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3076923076923077,
+        "support": 6.0
+      },
+      "Russula laeta": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Russula luteotacta": {
+        "precision": 0.3333333333333333,
+        "recall": 0.2222222222222222,
+        "f1-score": 0.26666666666666666,
+        "support": 9.0
+      },
+      "Russula maculata": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 6.0
+      },
+      "Russula melliolens": {
+        "precision": 0.2,
+        "recall": 0.125,
+        "f1-score": 0.15384615384615385,
+        "support": 8.0
+      },
+      "Russula melzeri": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 6.0
+      },
+      "Russula mustelina": {
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "f1-score": 0.4,
+        "support": 2.0
+      },
+      "Russula nauseosa": {
+        "precision": 0.6521739130434783,
+        "recall": 0.6818181818181818,
+        "f1-score": 0.6666666666666666,
+        "support": 22.0
+      },
+      "Russula nitida": {
+        "precision": 0.23529411764705882,
+        "recall": 0.4,
+        "f1-score": 0.2962962962962963,
+        "support": 20.0
+      },
+      "Russula nobilis": {
+        "precision": 0.5535714285714286,
+        "recall": 0.6595744680851063,
+        "f1-score": 0.6019417475728155,
+        "support": 47.0
+      },
+      "Russula ochroleuca": {
+        "precision": 0.788,
+        "recall": 0.8418803418803419,
+        "f1-score": 0.8140495867768595,
+        "support": 234.0
+      },
+      "Russula odorata": {
+        "precision": 0.6923076923076923,
+        "recall": 0.5806451612903226,
+        "f1-score": 0.631578947368421,
+        "support": 31.0
+      },
+      "Russula olivacea": {
+        "precision": 0.7575757575757576,
+        "recall": 0.6578947368421053,
+        "f1-score": 0.704225352112676,
+        "support": 38.0
+      },
+      "Russula paludosa": {
+        "precision": 0.7261904761904762,
+        "recall": 0.7625,
+        "f1-score": 0.7439024390243902,
+        "support": 80.0
+      },
+      "Russula parazurea": {
+        "precision": 0.08333333333333333,
+        "recall": 0.05,
+        "f1-score": 0.0625,
+        "support": 20.0
+      },
+      "Russula pelargonia": {
+        "precision": 0.5,
+        "recall": 0.07692307692307693,
+        "f1-score": 0.13333333333333333,
+        "support": 13.0
+      },
+      "Russula pseudointegra": {
+        "precision": 0.75,
+        "recall": 0.6428571428571429,
+        "f1-score": 0.6923076923076923,
+        "support": 14.0
+      },
+      "Russula puellaris": {
+        "precision": 0.5,
+        "recall": 0.42857142857142855,
+        "f1-score": 0.46153846153846156,
+        "support": 21.0
+      },
+      "Russula puellula": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 8.0
+      },
+      "Russula queletii": {
+        "precision": 0.7333333333333333,
+        "recall": 0.7746478873239436,
+        "f1-score": 0.7534246575342466,
+        "support": 71.0
+      },
+      "Russula recondita": {
+        "precision": 0.6517857142857143,
+        "recall": 0.6697247706422018,
+        "f1-score": 0.6606334841628959,
+        "support": 109.0
+      },
+      "Russula rhodopus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5.0
+      },
+      "Russula risigallina": {
+        "precision": 0.5172413793103449,
+        "recall": 0.5172413793103449,
+        "f1-score": 0.5172413793103449,
+        "support": 29.0
+      },
+      "Russula romellii": {
+        "precision": 0.3888888888888889,
+        "recall": 0.7,
+        "f1-score": 0.5,
+        "support": 10.0
+      },
+      "Russula rosea": {
+        "precision": 0.5714285714285714,
+        "recall": 0.7058823529411765,
+        "f1-score": 0.631578947368421,
+        "support": 51.0
+      },
+      "Russula roseoaurantia": {
+        "precision": 0.5,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.25,
+        "support": 6.0
+      },
+      "Russula sanguinea": {
+        "precision": 0.7222222222222222,
+        "recall": 0.7647058823529411,
+        "f1-score": 0.7428571428571429,
+        "support": 17.0
+      },
+      "Russula sardonia": {
+        "precision": 0.7,
+        "recall": 0.5185185185185185,
+        "f1-score": 0.5957446808510638,
+        "support": 27.0
+      },
+      "Russula seperina": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 6.0
+      },
+      "Russula silvestris": {
+        "precision": 0.2222222222222222,
+        "recall": 0.25,
+        "f1-score": 0.23529411764705882,
+        "support": 16.0
+      },
+      "Russula solaris": {
+        "precision": 0.6304347826086957,
+        "recall": 0.7073170731707317,
+        "f1-score": 0.6666666666666666,
+        "support": 41.0
+      },
+      "Russula sororia": {
+        "precision": 0.2,
+        "recall": 0.18181818181818182,
+        "f1-score": 0.19047619047619047,
+        "support": 11.0
+      },
+      "Russula subfoetens": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Russula subrubens": {
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1-score": 0.4444444444444444,
+        "support": 4.0
+      },
+      "Russula turci": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Russula velenovskyi": {
+        "precision": 0.5,
+        "recall": 0.3783783783783784,
+        "f1-score": 0.4307692307692308,
+        "support": 37.0
+      },
+      "Russula versicolor": {
+        "precision": 0.45454545454545453,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.38461538461538464,
+        "support": 30.0
+      },
+      "Russula vesca": {
+        "precision": 0.6641221374045801,
+        "recall": 0.7699115044247787,
+        "f1-score": 0.7131147540983607,
+        "support": 113.0
+      },
+      "Russula veternosa": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 7.0
+      },
+      "Russula vinosa": {
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1-score": 0.4,
+        "support": 12.0
+      },
+      "Russula violeipes": {
+        "precision": 0.6829268292682927,
+        "recall": 0.8,
+        "f1-score": 0.7368421052631579,
+        "support": 35.0
+      },
+      "Russula virescens": {
+        "precision": 0.8085106382978723,
+        "recall": 0.7450980392156863,
+        "f1-score": 0.7755102040816326,
+        "support": 51.0
+      },
+      "Russula viscida": {
+        "precision": 0.3333333333333333,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.2222222222222222,
+        "support": 6.0
+      },
+      "Russula xerampelina": {
+        "precision": 0.7435897435897436,
+        "recall": 0.7837837837837838,
+        "f1-score": 0.7631578947368421,
+        "support": 74.0
+      },
+      "accuracy": 0.7198810114030739,
+      "macro avg": {
+        "precision": 0.48023291973393817,
+        "recall": 0.4358153303316186,
+        "f1-score": 0.4413848014225476,
+        "support": 8068.0
+      },
+      "weighted avg": {
+        "precision": 0.7220097069274376,
+        "recall": 0.7198810114030739,
+        "f1-score": 0.714434911237067,
+        "support": 8068.0
+      }
+    }
+  },
+  "ViT+metadata + Label Smoothing": {
+    "accuracy": 0.7297967278135845,
+    "roc_auc": 0.9866377947636366,
+    "macro_precision": 0.4846036315522417,
+    "macro_recall": 0.44732555158529896,
+    "macro_f1": 0.4483376944102068,
+    "report": {
+      "Agaricus altipes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Agaricus arvensis": {
+        "precision": 0.5212765957446809,
+        "recall": 0.6621621621621622,
+        "f1-score": 0.5833333333333334,
+        "support": 74.0
+      },
+      "Agaricus augustus": {
+        "precision": 0.7771084337349398,
+        "recall": 0.7914110429447853,
+        "f1-score": 0.78419452887538,
+        "support": 163.0
+      },
+      "Agaricus bernardii": {
+        "precision": 0.7857142857142857,
+        "recall": 0.5789473684210527,
+        "f1-score": 0.6666666666666666,
+        "support": 19.0
+      },
+      "Agaricus bisporus": {
+        "precision": 0.2,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.25,
+        "support": 3.0
+      },
+      "Agaricus bitorquis": {
+        "precision": 0.78125,
+        "recall": 0.7575757575757576,
+        "f1-score": 0.7692307692307693,
+        "support": 66.0
+      },
+      "Agaricus bohusii": {
+        "precision": 0.7777777777777778,
+        "recall": 0.5,
+        "f1-score": 0.6086956521739131,
+        "support": 14.0
+      },
+      "Agaricus brunneolus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "Agaricus campestris": {
+        "precision": 0.5256410256410257,
+        "recall": 0.7068965517241379,
+        "f1-score": 0.6029411764705882,
+        "support": 58.0
+      },
+      "Agaricus crocodilinus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 13.0
+      },
+      "Agaricus cupreobrunneus": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1-score": 0.5,
+        "support": 2.0
+      },
+      "Agaricus depauperatus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "Agaricus devoniensis": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Agaricus dulcidulus": {
+        "precision": 0.09090909090909091,
+        "recall": 0.5,
+        "f1-score": 0.15384615384615385,
+        "support": 2.0
+      },
+      "Agaricus impudicus": {
+        "precision": 0.7191011235955056,
+        "recall": 0.7272727272727273,
+        "f1-score": 0.7231638418079096,
+        "support": 88.0
+      },
+      "Agaricus langei": {
+        "precision": 0.1111111111111111,
+        "recall": 0.07142857142857142,
+        "f1-score": 0.08695652173913043,
+        "support": 14.0
+      },
+      "Agaricus lanipes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Agaricus litoralis": {
+        "precision": 0.125,
+        "recall": 0.2857142857142857,
+        "f1-score": 0.17391304347826086,
+        "support": 7.0
+      },
+      "Agaricus moelleri": {
+        "precision": 0.5,
+        "recall": 0.4,
+        "f1-score": 0.4444444444444444,
+        "support": 15.0
+      },
+      "Agaricus subfloccosus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Agaricus subperonatus": {
+        "precision": 0.45454545454545453,
+        "recall": 0.5,
+        "f1-score": 0.47619047619047616,
+        "support": 10.0
+      },
+      "Agaricus sylvaticus": {
+        "precision": 0.5,
+        "recall": 0.5185185185185185,
+        "f1-score": 0.509090909090909,
+        "support": 27.0
+      },
+      "Agaricus sylvicola": {
+        "precision": 0.6716417910447762,
+        "recall": 0.5769230769230769,
+        "f1-score": 0.6206896551724138,
+        "support": 78.0
+      },
+      "Agaricus xanthodermus": {
+        "precision": 0.7581699346405228,
+        "recall": 0.7388535031847133,
+        "f1-score": 0.7483870967741936,
+        "support": 157.0
+      },
+      "Amanita ceciliae": {
+        "precision": 0.6190476190476191,
+        "recall": 0.7222222222222222,
+        "f1-score": 0.6666666666666666,
+        "support": 18.0
+      },
+      "Amanita citrina": {
+        "precision": 0.8275862068965517,
+        "recall": 0.5825242718446602,
+        "f1-score": 0.6837606837606838,
+        "support": 206.0
+      },
+      "Amanita crocea": {
+        "precision": 0.8571428571428571,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.75,
+        "support": 36.0
+      },
+      "Amanita franchetii": {
+        "precision": 1.0,
+        "recall": 0.35294117647058826,
+        "f1-score": 0.5217391304347826,
+        "support": 17.0
+      },
+      "Amanita fulva": {
+        "precision": 0.8805460750853242,
+        "recall": 0.9181494661921709,
+        "f1-score": 0.8989547038327527,
+        "support": 281.0
+      },
+      "Amanita gemmata": {
+        "precision": 0.5185185185185185,
+        "recall": 0.5384615384615384,
+        "f1-score": 0.5283018867924528,
+        "support": 26.0
+      },
+      "Amanita huijsmanii": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "Amanita lividopallescens": {
+        "precision": 0.5,
+        "recall": 0.75,
+        "f1-score": 0.6,
+        "support": 4.0
+      },
+      "Amanita muscaria": {
+        "precision": 0.9400749063670412,
+        "recall": 0.9653846153846154,
+        "f1-score": 0.952561669829222,
+        "support": 260.0
+      },
+      "Amanita olivaceogrisea": {
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.5,
+        "support": 3.0
+      },
+      "Amanita pantherina": {
+        "precision": 0.7943262411347518,
+        "recall": 0.8296296296296296,
+        "f1-score": 0.8115942028985508,
+        "support": 135.0
+      },
+      "Amanita phalloides": {
+        "precision": 0.8727272727272727,
+        "recall": 0.8311688311688312,
+        "f1-score": 0.8514412416851441,
+        "support": 231.0
+      },
+      "Amanita porphyria": {
+        "precision": 0.7613636363636364,
+        "recall": 0.6767676767676768,
+        "f1-score": 0.7165775401069518,
+        "support": 99.0
+      },
+      "Amanita regalis": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5.0
+      },
+      "Amanita rubescens": {
+        "precision": 0.8732943469785575,
+        "recall": 0.8853754940711462,
+        "f1-score": 0.8792934249263984,
+        "support": 506.0
+      },
+      "Amanita simulans": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Amanita submembranacea": {
+        "precision": 0.16666666666666666,
+        "recall": 0.5,
+        "f1-score": 0.25,
+        "support": 4.0
+      },
+      "Amanita vaginata": {
+        "precision": 0.6666666666666666,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.6153846153846154,
+        "support": 7.0
+      },
+      "Amanita virosa": {
+        "precision": 0.6666666666666666,
+        "recall": 0.8354430379746836,
+        "f1-score": 0.7415730337078652,
+        "support": 79.0
+      },
+      "Boletus edulis": {
+        "precision": 0.8014184397163121,
+        "recall": 0.8851174934725848,
+        "f1-score": 0.8411910669975186,
+        "support": 383.0
+      },
+      "Boletus pinophilus": {
+        "precision": 0.84,
+        "recall": 0.5121951219512195,
+        "f1-score": 0.6363636363636364,
+        "support": 41.0
+      },
+      "Boletus reticulatus": {
+        "precision": 0.7142857142857143,
+        "recall": 0.6504065040650406,
+        "f1-score": 0.6808510638297872,
+        "support": 123.0
+      },
+      "Clitocybe agrestis": {
+        "precision": 0.4,
+        "recall": 0.26666666666666666,
+        "f1-score": 0.32,
+        "support": 15.0
+      },
+      "Clitocybe amarescens": {
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1-score": 0.75,
+        "support": 5.0
+      },
+      "Clitocybe barbularum": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Clitocybe costata": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6666666666666666,
+        "support": 6.0
+      },
+      "Clitocybe diatreta": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Clitocybe fragrans": {
+        "precision": 0.8235294117647058,
+        "recall": 0.8805031446540881,
+        "f1-score": 0.851063829787234,
+        "support": 159.0
+      },
+      "Clitocybe metachroa": {
+        "precision": 0.28,
+        "recall": 0.4666666666666667,
+        "f1-score": 0.35,
+        "support": 15.0
+      },
+      "Clitocybe nebularis": {
+        "precision": 0.8680851063829788,
+        "recall": 0.9577464788732394,
+        "f1-score": 0.9107142857142857,
+        "support": 213.0
+      },
+      "Clitocybe obsoleta": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Clitocybe odora": {
+        "precision": 0.9482758620689655,
+        "recall": 0.8461538461538461,
+        "f1-score": 0.8943089430894309,
+        "support": 65.0
+      },
+      "Clitocybe phaeophthalma": {
+        "precision": 0.5,
+        "recall": 0.2222222222222222,
+        "f1-score": 0.3076923076923077,
+        "support": 9.0
+      },
+      "Clitocybe phyllophila": {
+        "precision": 0.7666666666666667,
+        "recall": 0.7666666666666667,
+        "f1-score": 0.7666666666666667,
+        "support": 30.0
+      },
+      "Clitocybe rivulosa": {
+        "precision": 0.75,
+        "recall": 0.8181818181818182,
+        "f1-score": 0.782608695652174,
+        "support": 33.0
+      },
+      "Clitocybe subspadicea": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5.0
+      },
+      "Clitocybe vibecina": {
+        "precision": 0.4444444444444444,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.5,
+        "support": 7.0
+      },
+      "Mycena abramsii": {
+        "precision": 0.5,
+        "recall": 0.4,
+        "f1-score": 0.4444444444444444,
+        "support": 10.0
+      },
+      "Mycena acicula": {
+        "precision": 0.9666666666666667,
+        "recall": 0.7837837837837838,
+        "f1-score": 0.8656716417910447,
+        "support": 37.0
+      },
+      "Mycena aetites": {
+        "precision": 0.6938775510204082,
+        "recall": 0.7083333333333334,
+        "f1-score": 0.7010309278350515,
+        "support": 48.0
+      },
+      "Mycena albidolilacea": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena amicta": {
+        "precision": 0.14285714285714285,
+        "recall": 0.08333333333333333,
+        "f1-score": 0.10526315789473684,
+        "support": 12.0
+      },
+      "Mycena arcangeliana": {
+        "precision": 0.6,
+        "recall": 0.5454545454545454,
+        "f1-score": 0.5714285714285714,
+        "support": 33.0
+      },
+      "Mycena aurantiomarginata": {
+        "precision": 1.0,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.7272727272727273,
+        "support": 7.0
+      },
+      "Mycena belliae": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1-score": 0.6666666666666666,
+        "support": 2.0
+      },
+      "Mycena bulbosa": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Mycena capillaripes": {
+        "precision": 0.25,
+        "recall": 0.14285714285714285,
+        "f1-score": 0.18181818181818182,
+        "support": 7.0
+      },
+      "Mycena chlorantha": {
+        "precision": 0.8181818181818182,
+        "recall": 0.9,
+        "f1-score": 0.8571428571428571,
+        "support": 10.0
+      },
+      "Mycena cinerella": {
+        "precision": 0.45454545454545453,
+        "recall": 0.625,
+        "f1-score": 0.5263157894736842,
+        "support": 8.0
+      },
+      "Mycena citrinomarginata": {
+        "precision": 0.75,
+        "recall": 0.3,
+        "f1-score": 0.42857142857142855,
+        "support": 10.0
+      },
+      "Mycena clavicularis": {
+        "precision": 0.4,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.5,
+        "support": 3.0
+      },
+      "Mycena clavularis": {
+        "precision": 0.5,
+        "recall": 0.125,
+        "f1-score": 0.2,
+        "support": 16.0
+      },
+      "Mycena concolor": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena crocata": {
+        "precision": 0.8986486486486487,
+        "recall": 0.95,
+        "f1-score": 0.9236111111111112,
+        "support": 140.0
+      },
+      "Mycena epipterygia": {
+        "precision": 0.8686868686868687,
+        "recall": 0.9052631578947369,
+        "f1-score": 0.8865979381443299,
+        "support": 95.0
+      },
+      "Mycena erubescens": {
+        "precision": 0.2,
+        "recall": 0.25,
+        "f1-score": 0.2222222222222222,
+        "support": 8.0
+      },
+      "Mycena filopes": {
+        "precision": 0.26666666666666666,
+        "recall": 0.26666666666666666,
+        "f1-score": 0.26666666666666666,
+        "support": 15.0
+      },
+      "Mycena flavescens": {
+        "precision": 0.4,
+        "recall": 0.1935483870967742,
+        "f1-score": 0.2608695652173913,
+        "support": 31.0
+      },
+      "Mycena galericulata": {
+        "precision": 0.75,
+        "recall": 0.8804347826086957,
+        "f1-score": 0.81,
+        "support": 184.0
+      },
+      "Mycena galopus": {
+        "precision": 0.5483870967741935,
+        "recall": 0.6071428571428571,
+        "f1-score": 0.576271186440678,
+        "support": 56.0
+      },
+      "Mycena haematopus": {
+        "precision": 0.8947368421052632,
+        "recall": 0.9379310344827586,
+        "f1-score": 0.9158249158249159,
+        "support": 145.0
+      },
+      "Mycena inclinata": {
+        "precision": 0.6538461538461539,
+        "recall": 0.5151515151515151,
+        "f1-score": 0.576271186440678,
+        "support": 33.0
+      },
+      "Mycena juniperina": {
+        "precision": 1.0,
+        "recall": 0.9090909090909091,
+        "f1-score": 0.9523809523809523,
+        "support": 11.0
+      },
+      "Mycena latifolia": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena leptocephala": {
+        "precision": 0.3548387096774194,
+        "recall": 0.3235294117647059,
+        "f1-score": 0.3384615384615385,
+        "support": 34.0
+      },
+      "Mycena luteovariegata": {
+        "precision": 0.9,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.8780487804878049,
+        "support": 21.0
+      },
+      "Mycena maculata": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "Mycena megaspora": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena meliigena": {
+        "precision": 0.72,
+        "recall": 0.9473684210526315,
+        "f1-score": 0.8181818181818182,
+        "support": 19.0
+      },
+      "Mycena metata": {
+        "precision": 0.5142857142857142,
+        "recall": 0.5142857142857142,
+        "f1-score": 0.5142857142857142,
+        "support": 35.0
+      },
+      "Mycena mirata": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena mucor": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena olivaceomarginata": {
+        "precision": 0.6666666666666666,
+        "recall": 0.8461538461538461,
+        "f1-score": 0.7457627118644068,
+        "support": 26.0
+      },
+      "Mycena pearsoniana": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena pelianthina": {
+        "precision": 0.8910891089108911,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.861244019138756,
+        "support": 108.0
+      },
+      "Mycena picta": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1.0
+      },
+      "Mycena polyadelpha": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Mycena polygramma": {
+        "precision": 0.5121951219512195,
+        "recall": 0.5384615384615384,
+        "f1-score": 0.525,
+        "support": 39.0
+      },
+      "Mycena pseudocorticola": {
+        "precision": 0.7450980392156863,
+        "recall": 0.9047619047619048,
+        "f1-score": 0.8172043010752689,
+        "support": 42.0
+      },
+      "Mycena pseudopicta": {
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1-score": 0.4,
+        "support": 4.0
+      },
+      "Mycena pterigena": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "Mycena purpureofusca": {
+        "precision": 0.4,
+        "recall": 0.2857142857142857,
+        "f1-score": 0.3333333333333333,
+        "support": 7.0
+      },
+      "Mycena renati": {
+        "precision": 1.0,
+        "recall": 0.8611111111111112,
+        "f1-score": 0.9253731343283582,
+        "support": 36.0
+      },
+      "Mycena rosea": {
+        "precision": 0.9431818181818182,
+        "recall": 0.9378531073446328,
+        "f1-score": 0.9405099150141643,
+        "support": 177.0
+      },
+      "Mycena rosella": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "Mycena rubromarginata": {
+        "precision": 0.375,
+        "recall": 0.46153846153846156,
+        "f1-score": 0.41379310344827586,
+        "support": 13.0
+      },
+      "Mycena sanguinolenta": {
+        "precision": 0.6981132075471698,
+        "recall": 0.6166666666666667,
+        "f1-score": 0.6548672566371682,
+        "support": 60.0
+      },
+      "Mycena scirpicola": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Mycena silvae-nigrae": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 4.0
+      },
+      "Mycena smithiana": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "Mycena stipata": {
+        "precision": 0.7894736842105263,
+        "recall": 0.6818181818181818,
+        "f1-score": 0.7317073170731707,
+        "support": 22.0
+      },
+      "Mycena stylobates": {
+        "precision": 0.5,
+        "recall": 0.2727272727272727,
+        "f1-score": 0.35294117647058826,
+        "support": 11.0
+      },
+      "Mycena tenerrima": {
+        "precision": 0.5769230769230769,
+        "recall": 0.6,
+        "f1-score": 0.5882352941176471,
+        "support": 25.0
+      },
+      "Mycena tintinnabulum": {
+        "precision": 0.7777777777777778,
+        "recall": 0.84,
+        "f1-score": 0.8076923076923077,
+        "support": 50.0
+      },
+      "Mycena vitilis": {
+        "precision": 0.62,
+        "recall": 0.5961538461538461,
+        "f1-score": 0.6078431372549019,
+        "support": 52.0
+      },
+      "Mycena vulgaris": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "Mycena xantholeuca": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 6.0
+      },
+      "Mycena zephirus": {
+        "precision": 0.6571428571428571,
+        "recall": 0.696969696969697,
+        "f1-score": 0.6764705882352942,
+        "support": 33.0
+      },
+      "Russula acrifolia": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "Russula adusta": {
+        "precision": 0.8541666666666666,
+        "recall": 0.9010989010989011,
+        "f1-score": 0.8770053475935828,
+        "support": 182.0
+      },
+      "Russula aeruginea": {
+        "precision": 0.6875,
+        "recall": 0.5892857142857143,
+        "f1-score": 0.6346153846153846,
+        "support": 56.0
+      },
+      "Russula albonigra": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Russula alnetorum": {
+        "precision": 0.5,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.4,
+        "support": 3.0
+      },
+      "Russula amoenolens": {
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1-score": 0.4,
+        "support": 30.0
+      },
+      "Russula anthracina": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "Russula aquosa": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "Russula atropurpurea": {
+        "precision": 0.42857142857142855,
+        "recall": 0.4838709677419355,
+        "f1-score": 0.45454545454545453,
+        "support": 31.0
+      },
+      "Russula atrorubens": {
+        "precision": 0.4444444444444444,
+        "recall": 0.36363636363636365,
+        "f1-score": 0.4,
+        "support": 11.0
+      },
+      "Russula aurea": {
+        "precision": 0.75,
+        "recall": 0.5,
+        "f1-score": 0.6,
+        "support": 6.0
+      },
+      "Russula aurora": {
+        "precision": 0.18181818181818182,
+        "recall": 0.3076923076923077,
+        "f1-score": 0.22857142857142856,
+        "support": 13.0
+      },
+      "Russula betularum": {
+        "precision": 0.5714285714285714,
+        "recall": 0.5957446808510638,
+        "f1-score": 0.5833333333333334,
+        "support": 47.0
+      },
+      "Russula brunneoviolacea": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5.0
+      },
+      "Russula caerulea": {
+        "precision": 0.5,
+        "recall": 0.375,
+        "f1-score": 0.42857142857142855,
+        "support": 8.0
+      },
+      "Russula carpini": {
+        "precision": 0.4,
+        "recall": 0.13333333333333333,
+        "f1-score": 0.2,
+        "support": 15.0
+      },
+      "Russula cessans": {
+        "precision": 0.35714285714285715,
+        "recall": 0.4166666666666667,
+        "f1-score": 0.38461538461538464,
+        "support": 24.0
+      },
+      "Russula chloroides": {
+        "precision": 0.40625,
+        "recall": 0.5,
+        "f1-score": 0.4482758620689655,
+        "support": 26.0
+      },
+      "Russula claroflava": {
+        "precision": 0.8484848484848485,
+        "recall": 0.835820895522388,
+        "f1-score": 0.8421052631578947,
+        "support": 67.0
+      },
+      "Russula clavipes": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Russula cuprea": {
+        "precision": 0.4444444444444444,
+        "recall": 0.36363636363636365,
+        "f1-score": 0.4,
+        "support": 11.0
+      },
+      "Russula curtipes": {
+        "precision": 0.5,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.25,
+        "support": 12.0
+      },
+      "Russula cyanoxantha": {
+        "precision": 0.5657894736842105,
+        "recall": 0.5512820512820513,
+        "f1-score": 0.5584415584415584,
+        "support": 78.0
+      },
+      "Russula decolorans": {
+        "precision": 0.5526315789473685,
+        "recall": 0.7777777777777778,
+        "f1-score": 0.6461538461538462,
+        "support": 27.0
+      },
+      "Russula delica": {
+        "precision": 0.5333333333333333,
+        "recall": 0.38095238095238093,
+        "f1-score": 0.4444444444444444,
+        "support": 21.0
+      },
+      "Russula densifolia": {
+        "precision": 0.3076923076923077,
+        "recall": 0.26666666666666666,
+        "f1-score": 0.2857142857142857,
+        "support": 15.0
+      },
+      "Russula depallens": {
+        "precision": 0.46551724137931033,
+        "recall": 0.6,
+        "f1-score": 0.5242718446601942,
+        "support": 45.0
+      },
+      "Russula emetica": {
+        "precision": 0.41379310344827586,
+        "recall": 0.7058823529411765,
+        "f1-score": 0.5217391304347826,
+        "support": 17.0
+      },
+      "Russula emeticicolor": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Russula faginea": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 7.0
+      },
+      "Russula farinipes": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6666666666666666,
+        "support": 6.0
+      },
+      "Russula faustiana": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Russula fellea": {
+        "precision": 0.6716417910447762,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.6923076923076923,
+        "support": 63.0
+      },
+      "Russula foetens": {
+        "precision": 0.6578947368421053,
+        "recall": 0.6493506493506493,
+        "f1-score": 0.6535947712418301,
+        "support": 77.0
+      },
+      "Russula fragilis": {
+        "precision": 0.5961538461538461,
+        "recall": 0.7560975609756098,
+        "f1-score": 0.6666666666666666,
+        "support": 41.0
+      },
+      "Russula gracillima": {
+        "precision": 1.0,
+        "recall": 0.08,
+        "f1-score": 0.14814814814814814,
+        "support": 25.0
+      },
+      "Russula grata": {
+        "precision": 0.18181818181818182,
+        "recall": 0.2727272727272727,
+        "f1-score": 0.21818181818181817,
+        "support": 22.0
+      },
+      "Russula graveolens": {
+        "precision": 0.23076923076923078,
+        "recall": 0.375,
+        "f1-score": 0.2857142857142857,
+        "support": 16.0
+      },
+      "Russula grisea": {
+        "precision": 0.1111111111111111,
+        "recall": 0.125,
+        "f1-score": 0.11764705882352941,
+        "support": 8.0
+      },
+      "Russula heterophylla": {
+        "precision": 0.4166666666666667,
+        "recall": 0.4,
+        "f1-score": 0.40816326530612246,
+        "support": 25.0
+      },
+      "Russula illota": {
+        "precision": 0.42857142857142855,
+        "recall": 0.25,
+        "f1-score": 0.3157894736842105,
+        "support": 12.0
+      },
+      "Russula insignis": {
+        "precision": 0.5,
+        "recall": 0.2,
+        "f1-score": 0.2857142857142857,
+        "support": 5.0
+      },
+      "Russula integra": {
+        "precision": 0.5625,
+        "recall": 0.6,
+        "f1-score": 0.5806451612903226,
+        "support": 15.0
+      },
+      "Russula ionochlora": {
+        "precision": 0.2,
+        "recall": 0.25,
+        "f1-score": 0.2222222222222222,
+        "support": 12.0
+      },
+      "Russula laccata": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1-score": 0.5,
+        "support": 6.0
+      },
+      "Russula laeta": {
+        "precision": 0.16666666666666666,
+        "recall": 0.5,
+        "f1-score": 0.25,
+        "support": 2.0
+      },
+      "Russula luteotacta": {
+        "precision": 0.5,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.4,
+        "support": 9.0
+      },
+      "Russula maculata": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 6.0
+      },
+      "Russula melliolens": {
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1-score": 0.4,
+        "support": 8.0
+      },
+      "Russula melzeri": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 6.0
+      },
+      "Russula mustelina": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 2.0
+      },
+      "Russula nauseosa": {
+        "precision": 0.5217391304347826,
+        "recall": 0.5454545454545454,
+        "f1-score": 0.5333333333333333,
+        "support": 22.0
+      },
+      "Russula nitida": {
+        "precision": 0.3684210526315789,
+        "recall": 0.35,
+        "f1-score": 0.358974358974359,
+        "support": 20.0
+      },
+      "Russula nobilis": {
+        "precision": 0.5967741935483871,
+        "recall": 0.7872340425531915,
+        "f1-score": 0.6788990825688074,
+        "support": 47.0
+      },
+      "Russula ochroleuca": {
+        "precision": 0.7915057915057915,
+        "recall": 0.8760683760683761,
+        "f1-score": 0.8316430020283976,
+        "support": 234.0
+      },
+      "Russula odorata": {
+        "precision": 0.6818181818181818,
+        "recall": 0.4838709677419355,
+        "f1-score": 0.5660377358490566,
+        "support": 31.0
+      },
+      "Russula olivacea": {
+        "precision": 0.6578947368421053,
+        "recall": 0.6578947368421053,
+        "f1-score": 0.6578947368421053,
+        "support": 38.0
+      },
+      "Russula paludosa": {
+        "precision": 0.7125,
+        "recall": 0.7125,
+        "f1-score": 0.7125,
+        "support": 80.0
+      },
+      "Russula parazurea": {
+        "precision": 0.25,
+        "recall": 0.1,
+        "f1-score": 0.14285714285714285,
+        "support": 20.0
+      },
+      "Russula pelargonia": {
+        "precision": 0.5,
+        "recall": 0.15384615384615385,
+        "f1-score": 0.23529411764705882,
+        "support": 13.0
+      },
+      "Russula pseudointegra": {
+        "precision": 0.5384615384615384,
+        "recall": 0.5,
+        "f1-score": 0.5185185185185185,
+        "support": 14.0
+      },
+      "Russula puellaris": {
+        "precision": 0.5294117647058824,
+        "recall": 0.42857142857142855,
+        "f1-score": 0.47368421052631576,
+        "support": 21.0
+      },
+      "Russula puellula": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 8.0
+      },
+      "Russula queletii": {
+        "precision": 0.7866666666666666,
+        "recall": 0.8309859154929577,
+        "f1-score": 0.8082191780821918,
+        "support": 71.0
+      },
+      "Russula recondita": {
+        "precision": 0.6875,
+        "recall": 0.6055045871559633,
+        "f1-score": 0.6439024390243903,
+        "support": 109.0
+      },
+      "Russula rhodopus": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5.0
+      },
+      "Russula risigallina": {
+        "precision": 0.5416666666666666,
+        "recall": 0.4482758620689655,
+        "f1-score": 0.49056603773584906,
+        "support": 29.0
+      },
+      "Russula romellii": {
+        "precision": 0.3125,
+        "recall": 0.5,
+        "f1-score": 0.38461538461538464,
+        "support": 10.0
+      },
+      "Russula rosea": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6666666666666666,
+        "support": 51.0
+      },
+      "Russula roseoaurantia": {
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3333333333333333,
+        "support": 6.0
+      },
+      "Russula sanguinea": {
+        "precision": 0.7222222222222222,
+        "recall": 0.7647058823529411,
+        "f1-score": 0.7428571428571429,
+        "support": 17.0
+      },
+      "Russula sardonia": {
+        "precision": 0.7142857142857143,
+        "recall": 0.5555555555555556,
+        "f1-score": 0.625,
+        "support": 27.0
+      },
+      "Russula seperina": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.8,
+        "support": 6.0
+      },
+      "Russula silvestris": {
+        "precision": 0.3333333333333333,
+        "recall": 0.25,
+        "f1-score": 0.2857142857142857,
+        "support": 16.0
+      },
+      "Russula solaris": {
+        "precision": 0.6346153846153846,
+        "recall": 0.8048780487804879,
+        "f1-score": 0.7096774193548387,
+        "support": 41.0
+      },
+      "Russula sororia": {
+        "precision": 0.4444444444444444,
+        "recall": 0.36363636363636365,
+        "f1-score": 0.4,
+        "support": 11.0
+      },
+      "Russula subfoetens": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Russula subrubens": {
+        "precision": 0.6666666666666666,
+        "recall": 0.5,
+        "f1-score": 0.5714285714285714,
+        "support": 4.0
+      },
+      "Russula turci": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Russula velenovskyi": {
+        "precision": 0.5263157894736842,
+        "recall": 0.5405405405405406,
+        "f1-score": 0.5333333333333333,
+        "support": 37.0
+      },
+      "Russula versicolor": {
+        "precision": 0.5,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.4,
+        "support": 30.0
+      },
+      "Russula vesca": {
+        "precision": 0.6412213740458015,
+        "recall": 0.7433628318584071,
+        "f1-score": 0.6885245901639344,
+        "support": 113.0
+      },
+      "Russula veternosa": {
+        "precision": 0.2,
+        "recall": 0.14285714285714285,
+        "f1-score": 0.16666666666666666,
+        "support": 7.0
+      },
+      "Russula vinosa": {
+        "precision": 1.0,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.2857142857142857,
+        "support": 12.0
+      },
+      "Russula violeipes": {
+        "precision": 0.6097560975609756,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.6578947368421053,
+        "support": 35.0
+      },
+      "Russula virescens": {
+        "precision": 0.8125,
+        "recall": 0.7647058823529411,
+        "f1-score": 0.7878787878787878,
+        "support": 51.0
+      },
+      "Russula viscida": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 6.0
+      },
+      "Russula xerampelina": {
+        "precision": 0.7349397590361446,
+        "recall": 0.8243243243243243,
+        "f1-score": 0.7770700636942676,
+        "support": 74.0
+      },
+      "accuracy": 0.7297967278135845,
+      "macro avg": {
+        "precision": 0.4846036315522417,
+        "recall": 0.44732555158529896,
+        "f1-score": 0.4483376944102068,
+        "support": 8068.0
+      },
+      "weighted avg": {
+        "precision": 0.7301523978809821,
+        "recall": 0.7297967278135845,
+        "f1-score": 0.7229274616124894,
+        "support": 8068.0
+      }
+    }
+  }
+}

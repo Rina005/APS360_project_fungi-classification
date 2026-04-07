@@ -1,0 +1,4 @@
+FungiTastic/
+__pycache__/
+*.npy
+*.pth

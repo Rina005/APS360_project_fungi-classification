@@ -1,0 +1,7 @@
+Model,Accuracy,ROC-AUC,Macro Precision,Macro Recall,Macro F1
+EfficientNet-B3 (baseline),0.6821,0.9872,0.4346,0.4197,0.4079
+ViT+metadata + CE,0.7130,0.9904,0.4861,0.4378,0.4417
+ViT+metadata + Focal Loss,0.7034,0.9918,0.4811,0.4351,0.4398
+ViT+metadata + Label Smoothing,0.7183,0.9823,0.4816,0.4279,0.4356
+ViT+metadata staged + CE,0.6597,0.9869,0.4277,0.3784,0.3831
+ViT+metadata staged + Focal,0.5222,0.9775,0.3189,0.3509,0.3151
